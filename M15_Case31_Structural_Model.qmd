@@ -87,7 +87,7 @@ I follow the original Hypotheses Assignment worksheet for numbering: H1 concerns
 ## Planned tests and rationale
 
 | Research question / hypothesis | Predictor | Outcome | Variable types | Expected relationship | Planned test |
-|------------|------------|------------|------------|------------|------------|
+|----|----|----|----|----|----|
 | R4a | Residence | Employee proficiencies | Observed → latent | Non-directional | Structural path |
 | P1 (R3/R6 extension) | Employee proficiencies | Q32 | Latent → observed | Positive | Path a |
 | H5b | Q32 | Q37r | Observed → observed | Positive | Path b |
@@ -108,7 +108,7 @@ The primary SEM tests H5b but not H5a, H5c or H5d separately. To address the ori
 # Constructs, Indicators, and Variable Roles
 
 | Construct or variable | Indicators / items | Scale and coding | Role in revised SEM |
-|------------------|------------------|------------------|------------------|
+|----|----|----|----|
 | Employee proficiencies | Q3 courteous; Q4 helpful; Q5 professional; Q6 available | 1 strongly disagree–5 strongly agree | Latent, predicted by residence; predicts Q32 and Q37r |
 | Operational effectiveness (original candidate) | Q9r, Q10, Q11, Q12, Q31, Q32, Q33, Q34 | Mixed response formats | Evaluated in original CFA; not retained as a latent predictor |
 | Loan-processing promptness | Q32 | 1 strongly disagree–5 strongly agree | Observed intermediate outcome |
@@ -703,7 +703,3 @@ Luo, X. (2026). *Case 31 Measurement Model Assessment*, *Case 31 Data Preparatio
 - [GitHub Repository](https://github.com/Sheilaaa0312/M15-Structural-Model-Hypothesis-Testing-with-Case-31)
 
 - [GitHub Pages Report](https://sheilaaa0312.github.io/M15-Structural-Model-Hypothesis-Testing-with-Case-31/M15_Case31_Structural_Model.html)
-
-```{r}
-sessionInfo()
-```

@@ -5459,7 +5459,8 @@ window.Quarto = {
   <li><a href="#what-is-sem" id="toc-what-is-sem" class="nav-link" data-scroll-target="#what-is-sem"><span class="header-section-number">2.1</span> What is SEM?</a></li>
   <li><a href="#latent-variables-observed-variables-and-measurement-error" id="toc-latent-variables-observed-variables-and-measurement-error" class="nav-link" data-scroll-target="#latent-variables-observed-variables-and-measurement-error"><span class="header-section-number">2.2</span> Latent variables, observed variables and measurement error</a></li>
   <li><a href="#measurement-and-structural-models" id="toc-measurement-and-structural-models" class="nav-link" data-scroll-target="#measurement-and-structural-models"><span class="header-section-number">2.3</span> Measurement and structural models</a></li>
-  <li><a href="#direct-indirect-and-total-effects" id="toc-direct-indirect-and-total-effects" class="nav-link" data-scroll-target="#direct-indirect-and-total-effects"><span class="header-section-number">2.4</span> Direct, indirect and total effects</a></li>
+  <li><a href="#exogenous-and-endogenous-variables" id="toc-exogenous-and-endogenous-variables" class="nav-link" data-scroll-target="#exogenous-and-endogenous-variables"><span class="header-section-number">2.4</span> Exogenous and endogenous variables</a></li>
+  <li><a href="#direct-indirect-and-total-effects" id="toc-direct-indirect-and-total-effects" class="nav-link" data-scroll-target="#direct-indirect-and-total-effects"><span class="header-section-number">2.5</span> Direct, indirect and total effects</a></li>
   </ul></li>
   <li><a href="#case-31-hypotheses-and-model-rationale" id="toc-case-31-hypotheses-and-model-rationale" class="nav-link" data-scroll-target="#case-31-hypotheses-and-model-rationale"><span class="header-section-number">3</span> Case 31 Hypotheses and Model Rationale</a>
   <ul class="collapse">
@@ -5493,6 +5494,11 @@ window.Quarto = {
   <li><a href="#hypothesis-testing" id="toc-hypothesis-testing" class="nav-link" data-scroll-target="#hypothesis-testing"><span class="header-section-number">8.3</span> Hypothesis testing</a></li>
   <li><a href="#direct-indirect-and-total-associations" id="toc-direct-indirect-and-total-associations" class="nav-link" data-scroll-target="#direct-indirect-and-total-associations"><span class="header-section-number">8.4</span> Direct, indirect and total associations</a></li>
   <li><a href="#limited-model-review" id="toc-limited-model-review" class="nav-link" data-scroll-target="#limited-model-review"><span class="header-section-number">8.5</span> Limited model review</a></li>
+  <li><a href="#alternative-structural-model-h5ah5d-at-the-item-level" id="toc-alternative-structural-model-h5ah5d-at-the-item-level" class="nav-link" data-scroll-target="#alternative-structural-model-h5ah5d-at-the-item-level"><span class="header-section-number">8.6</span> Alternative structural model: H5a–H5d at the item level</a>
+  <ul class="collapse">
+  <li><a href="#measurement-and-model-fit" id="toc-measurement-and-model-fit" class="nav-link" data-scroll-target="#measurement-and-model-fit"><span class="header-section-number">8.6.1</span> Measurement and model fit</a></li>
+  <li><a href="#hypothesis-testing-h5ah5d" id="toc-hypothesis-testing-h5ah5d" class="nav-link" data-scroll-target="#hypothesis-testing-h5ah5d"><span class="header-section-number">8.6.2</span> Hypothesis testing: H5a–H5d</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#interpretation-managerial-meaning-and-limitations" id="toc-interpretation-managerial-meaning-and-limitations" class="nav-link" data-scroll-target="#interpretation-managerial-meaning-and-limitations"><span class="header-section-number">9</span> Interpretation, Managerial Meaning, and Limitations</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">10</span> Conclusion</a></li>
@@ -5552,15 +5558,20 @@ window.Quarto = {
 <p>Following the measurement assessment lecture, an observed score can be expressed as:</p>
 <p><span class="math display">\[X_O = X_T + X_S + X_R\]</span></p>
 <p>where <span class="math inline">\(X_T\)</span> is the true score, <span class="math inline">\(X_S\)</span> is systematic error and <span class="math inline">\(X_R\)</span> is random error. Reliability concerns consistency; validity concerns whether the measure represents its intended construct. Reliability is necessary but not sufficient for validity.</p>
-<p>Employee proficiencies cannot be observed directly, but Q3–Q6 measure members’ perceptions of courtesy, helpfulness, professionalism and availability. A reflective measurement model relates these indicators to a latent factor. In contrast, Q32 and Q37r are used as observed responses; their measurement error is not separately identified in this model.</p>
+<p>Employee proficiencies cannot be observed directly, but Q3–Q6 measure members’ perceptions of courtesy, helpfulness, professionalism and availability. A reflective measurement model relates these indicators to a latent factor. As discussed in the SEM foundations lecture, I would expect members with a favorable overall attitude toward EFCU employees to give similar ratings for courtesy, helpfulness, professionalism and availability. This is why I specify Q3–Q6 as reflective indicators of employee proficiencies.</p>
+<p>The operational items are less straightforward. A member may be satisfied with the accuracy of account statements but dissatisfied with loan-processing speed. Although these items all concern the credit union’s operations, they may not reflect the same underlying attitude. In contrast to the latent employee construct, Q32 and Q37r are observed responses, and their measurement error is not separately estimated. I do not specify a formative model for this assignment.</p>
 </section>
 <section id="measurement-and-structural-models" class="level2" data-number="2.3">
 <h2 data-number="2.3" class="anchored" data-anchor-id="measurement-and-structural-models"><span class="header-section-number">2.3</span> Measurement and structural models</h2>
 <p>The measurement model examines relationships between latent constructs and their indicators. The structural model examines hypothesized directional relationships among constructs and observed variables. Following the two-step approach of Anderson and Gerbing (1988), I evaluate the measurement model before interpreting the structural coefficients.</p>
 <p>In a path diagram, latent constructs are represented by ovals, observed variables by rectangles, and measurement errors or disturbances by circles. Single-headed arrows represent directional relationships; double-headed arrows represent covariances. These conventions follow the Sturgis video and Dr. Jung’s <em>Foundations of Structural Equation Modeling</em> materials.</p>
 </section>
-<section id="direct-indirect-and-total-effects" class="level2" data-number="2.4">
-<h2 data-number="2.4" class="anchored" data-anchor-id="direct-indirect-and-total-effects"><span class="header-section-number">2.4</span> Direct, indirect and total effects</h2>
+<section id="exogenous-and-endogenous-variables" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="exogenous-and-endogenous-variables"><span class="header-section-number">2.4</span> Exogenous and endogenous variables</h2>
+<p>The SEM foundations lecture distinguishes exogenous variables, which are not predicted by other variables in the model, from endogenous variables, which are predicted by one or more variables. In my revised model, loan status and residence are exogenous. Employee proficiencies are endogenous because residence predicts them, but they also predict Q32 and Q37r. Both Q32 and Q37r are endogenous observed variables. This is a useful feature of SEM: the same construct can serve as an outcome in one equation and a predictor in another.</p>
+</section>
+<section id="direct-indirect-and-total-effects" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="direct-indirect-and-total-effects"><span class="header-section-number">2.5</span> Direct, indirect and total effects</h2>
 <p>If employee proficiencies are associated with perceived processing promptness (path <span class="math inline">\(a\)</span>), and promptness is associated with overall efficiency (path <span class="math inline">\(b\)</span>), the indirect association is <span class="math inline">\(ab\)</span>. The direct association conditional on promptness is <span class="math inline">\(c&#39;\)</span>, and the total association is <span class="math inline">\(c&#39;+ab\)</span>. Unlike mediation, moderation concerns whether an association differs across levels of another variable. I do not estimate a loan-status-by-residence interaction in the primary model because that would address a different hypothesis and outcome.</p>
 <p>The cross-sectional design does not establish temporal order. Consequently, directional paths and indirect effects describe associations consistent with the proposed model, not proof of causation.</p>
 </section>
@@ -5665,10 +5676,42 @@ window.Quarto = {
 <td>Non-directional</td>
 <td>Adjusted paths</td>
 </tr>
+<tr class="odd">
+<td>H5a (item-level alternative)</td>
+<td>Q31</td>
+<td>Q37r</td>
+<td>Observed → observed</td>
+<td>Positive</td>
+<td>Structural path</td>
+</tr>
+<tr class="even">
+<td>H5b (item-level alternative)</td>
+<td>Q32</td>
+<td>Q37r</td>
+<td>Observed → observed</td>
+<td>Positive</td>
+<td>Structural path</td>
+</tr>
+<tr class="odd">
+<td>H5c (item-level alternative)</td>
+<td>Q33</td>
+<td>Q37r</td>
+<td>Observed → observed</td>
+<td>Positive</td>
+<td>Structural path</td>
+</tr>
+<tr class="even">
+<td>H5d (item-level alternative)</td>
+<td>Q34</td>
+<td>Q37r</td>
+<td>Observed → observed</td>
+<td>Positive</td>
+<td>Structural path</td>
+</tr>
 </tbody>
 </table>
 <p>Members who perceive employees as helpful, professional and available may also perceive application processing as prompt (P1). Their employee experiences may relate directly to overall evaluations beyond processing promptness (P2). H5b provides the rationale for the promptness-to-efficiency path. P3 combines P1 and H5b to test an indirect association. Current loan status is included because members with and without current loans may have different experiences of lending services. These control paths are extensions, not direct tests of H3 or H4. Residence accounts for potential geographic differences in access and service experience.</p>
-<p>H5a, H5c and H5d are addressed in my earlier multiple regression assignment; they are not separately tested in the revised primary SEM. This model does not answer R4b, the full R6 or the broader borrowing-behavior question.</p>
+<p>The primary SEM tests H5b but not H5a, H5c or H5d separately. To address the original four H5 hypotheses, I also estimate the item-level alternative suggested in the assignment instructions. This alternative uses Q31–Q34 as separate observed predictors of Q37r, together with employee proficiencies, loan status and residence. It builds on my earlier H5a–H5d regression and lets me examine the four operational items without assuming that they form a reliable latent factor. Neither model answers R4b, the full R6 or the broader borrowing-behavior question.</p>
 </section>
 </section>
 <section id="constructs-indicators-and-variable-roles" class="level1" data-number="4">
@@ -5727,7 +5770,7 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>Q9r measures statement frequency; Q10 measures statement accuracy; Q11 measures statement comprehensibility; Q12 measures confidentiality of account information; Q31 measures confidentiality of personal financial information; Q32 measures processing promptness; Q33 measures adequacy of services; and Q34 measures simplicity of loan applications.</p>
+<p>Q9r measures statement frequency; Q10 measures statement accuracy; Q11 measures statement comprehensibility; Q12 measures confidentiality of account information; Q31 measures confidentiality of personal financial information; Q32 measures processing promptness; Q33 measures adequacy of services; and Q34 measures simplicity of loan applications. In the separate H5 model, Q31–Q34 retain their five-point agreement scales and serve as individual observed predictors.</p>
 </section>
 <section id="data-preparation" class="level1" data-number="5">
 <h1 data-number="5"><span class="header-section-number">5</span> Data Preparation</h1>
@@ -6122,7 +6165,9 @@ loan_status 0.04
 residence   0.04</code></pre>
 </div>
 </div>
-<p>The employee items and the operational items use different response scales, so I do not compare their raw means as if they measured the same thing. I retain the ML and FIML approach used in M13. FIML allows me to use available responses when some indicators or outcomes are missing. I exclude records with missing loan status or residence before estimating the structural model. Treating the rating scales as approximately continuous is a limitation, particularly for the binary operational items in the original CFA.</p>
+<p>The four employee items have mean ratings above 4 on the five-point agreement scale. Courtesy has the highest mean (4.35), followed by helpfulness (4.31). Professionalism and availability both have mean ratings of about 4.08. These results suggest that members generally agree that EFCU employees are courteous, helpful, professional and available. This also provides descriptive context for R3. I do not compare the means of the operational items directly because their response scales differ.</p>
+<p>After recoding, Q12 has 22 missing responses and Q37r has seven. Loan status and residence have no missing values, so no respondents need to be excluded because of the two controls. The restricted responses to some operational items are also worth noting: 125 of 128 members answered Yes to Q11. The item provides relatively little variation for distinguishing members’ evaluations of the credit union.</p>
+<p>I retain the ML and FIML approach used in M13. FIML uses the available responses when some indicators or outcomes are missing, under the usual missing-data assumptions. I exclude records with missing observed exogenous predictors before estimating each structural model. Treating the ratings as approximately continuous is a limitation, particularly for the binary operational items in the original CFA.</p>
 </section>
 </section>
 <section id="proposed-structural-model" class="level1" data-number="6">
@@ -6592,9 +6637,11 @@ Operational_Effectiveness  0.662  1.000</code></pre>
 <section id="reliability-and-validity" class="level2" data-number="7.2">
 <h2 data-number="7.2" class="anchored" data-anchor-id="reliability-and-validity"><span class="header-section-number">7.2</span> Reliability and validity</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>employee_alpha <span class="ot">&lt;-</span> d <span class="sc">|&gt;</span></span>
 <span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(q3<span class="sc">:</span>q6) <span class="sc">|&gt;</span></span>
-<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>  psych<span class="sc">::</span><span class="fu">alpha</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>  psych<span class="sc">::</span><span class="fu">alpha</span>()</span>
+<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a>employee_alpha</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
 Reliability analysis   
@@ -6629,10 +6676,15 @@ q4 0.01 0.11 0.45 0.44    0
 q5 0.00 0.18 0.56 0.26    0
 q6 0.03 0.18 0.47 0.32    0</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
-<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(q9r, <span class="at">q10r =</span> <span class="dv">5</span> <span class="sc">-</span> q10, <span class="at">q11r =</span> <span class="dv">3</span> <span class="sc">-</span> q11, <span class="at">q12r =</span> <span class="dv">3</span> <span class="sc">-</span> q12,</span>
-<span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a>            q31, q32, q33, q34) <span class="sc">|&gt;</span></span>
-<span id="cb47-4"><a href="#cb47-4" aria-hidden="true" tabindex="-1"></a>  psych<span class="sc">::</span><span class="fu">alpha</span>(<span class="at">check.keys =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>operational_alpha <span class="ot">&lt;-</span> d <span class="sc">|&gt;</span></span>
+<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(</span>
+<span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a>    q9r,</span>
+<span id="cb47-4"><a href="#cb47-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">q10r =</span> <span class="dv">5</span> <span class="sc">-</span> q10,</span>
+<span id="cb47-5"><a href="#cb47-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">q11r =</span> <span class="dv">3</span> <span class="sc">-</span> q11,</span>
+<span id="cb47-6"><a href="#cb47-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">q12r =</span> <span class="dv">3</span> <span class="sc">-</span> q12,</span>
+<span id="cb47-7"><a href="#cb47-7" aria-hidden="true" tabindex="-1"></a>    q31, q32, q33, q34</span>
+<span id="cb47-8"><a href="#cb47-8" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb47-9"><a href="#cb47-9" aria-hidden="true" tabindex="-1"></a>  psych<span class="sc">::</span><span class="fu">alpha</span>(<span class="at">check.keys =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Warning in psych::alpha(transmute(d, q9r, q10r = 5 - q10, q11r = 3 - q11, : Some items were negatively correlated with the first principal component and probably 
 should be reversed.  
@@ -6643,6 +6695,7 @@ To do this, run the function again with the &#39;check.keys=TRUE&#39; option</co
 probably should be reversed.  
 To do this, run the function again with the &#39;check.keys=TRUE&#39; option</code></pre>
 </div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb50"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a>operational_alpha</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
 Reliability analysis   
@@ -6691,16 +6744,17 @@ q33  0.00 0.05 0.35 0.54 0.05 0.00
 q34  0.02 0.11 0.30 0.55 0.02 0.00</code></pre>
 </div>
 </div>
-<p>The employee items had Cronbach’s alpha of about .866 in the earlier analysis, indicating that members’ ratings of courtesy, helpfulness, professionalism and availability are reasonably consistent. I reverse the coding of Q10–Q12 for the operational reliability check only. Changing the direction of their coding does not solve the problem that these items measure different aspects of service. I also examine CR and AVE rather than relying on alpha alone.</p>
+<p>The employee items have Cronbach’s alpha of 0.866, indicating good internal consistency. The original eight operational items have alpha of 0.458. This is much weaker. The measurement assessment lecture describes an alpha of .60 or less as generally unsatisfactory. Members’ ratings of the four employee characteristics are more consistent than their evaluations of the different aspects of EFCU’s operations.</p>
+<p>I reverse Q10–Q12 for this reliability check only so that favorable responses have higher scores. This does not solve the differences in content or response formats. Q9r still measures frequency rather than satisfaction. Also, the eight-item alpha here is not the same as the four-item alpha for Q31–Q34 in my earlier reliability assignment. I examine composite reliability and AVE next because internal consistency alone does not establish construct validity.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb51"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>original_quality <span class="ot">&lt;-</span> <span class="fu">standardizedSolution</span>(fit_original) <span class="sc">|&gt;</span></span>
-<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;=~&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb51-4"><a href="#cb51-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">loading =</span> <span class="fu">if_else</span>(rhs <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;q10&quot;</span>, <span class="st">&quot;q11&quot;</span>, <span class="st">&quot;q12&quot;</span>), <span class="sc">-</span>est.std, est.std)) <span class="sc">|&gt;</span></span>
-<span id="cb51-5"><a href="#cb51-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(lhs) <span class="sc">|&gt;</span></span>
-<span id="cb51-6"><a href="#cb51-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">CR =</span> <span class="fu">sum</span>(loading)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> (<span class="fu">sum</span>(loading)<span class="sc">^</span><span class="dv">2</span> <span class="sc">+</span> <span class="fu">sum</span>(<span class="dv">1</span> <span class="sc">-</span> loading<span class="sc">^</span><span class="dv">2</span>)),</span>
-<span id="cb51-7"><a href="#cb51-7" aria-hidden="true" tabindex="-1"></a>            <span class="at">AVE =</span> <span class="fu">mean</span>(loading<span class="sc">^</span><span class="dv">2</span>), <span class="at">sqrt_AVE =</span> <span class="fu">sqrt</span>(AVE), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>)</span>
-<span id="cb51-8"><a href="#cb51-8" aria-hidden="true" tabindex="-1"></a>original_quality</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb52"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a>original_quality <span class="ot">&lt;-</span> <span class="fu">standardizedSolution</span>(fit_original) <span class="sc">|&gt;</span></span>
+<span id="cb52-2"><a href="#cb52-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb52-3"><a href="#cb52-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;=~&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb52-4"><a href="#cb52-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">loading =</span> <span class="fu">if_else</span>(rhs <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;q10&quot;</span>, <span class="st">&quot;q11&quot;</span>, <span class="st">&quot;q12&quot;</span>), <span class="sc">-</span>est.std, est.std)) <span class="sc">|&gt;</span></span>
+<span id="cb52-5"><a href="#cb52-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(lhs) <span class="sc">|&gt;</span></span>
+<span id="cb52-6"><a href="#cb52-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">CR =</span> <span class="fu">sum</span>(loading)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> (<span class="fu">sum</span>(loading)<span class="sc">^</span><span class="dv">2</span> <span class="sc">+</span> <span class="fu">sum</span>(<span class="dv">1</span> <span class="sc">-</span> loading<span class="sc">^</span><span class="dv">2</span>)),</span>
+<span id="cb52-7"><a href="#cb52-7" aria-hidden="true" tabindex="-1"></a>            <span class="at">AVE =</span> <span class="fu">mean</span>(loading<span class="sc">^</span><span class="dv">2</span>), <span class="at">sqrt_AVE =</span> <span class="fu">sqrt</span>(AVE), <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>)</span>
+<span id="cb52-8"><a href="#cb52-8" aria-hidden="true" tabindex="-1"></a>original_quality</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 2 × 4
   lhs                          CR   AVE sqrt_AVE
@@ -6708,10 +6762,10 @@ q34  0.02 0.11 0.30 0.55 0.02 0.00</code></pre>
 1 Employee_Proficiencies    0.873 0.635    0.797
 2 Operational_Effectiveness 0.485 0.139    0.373</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb53"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>factor_cor <span class="ot">&lt;-</span> <span class="fu">lavInspect</span>(fit_original, <span class="st">&quot;cor.lv&quot;</span>)[<span class="dv">1</span>, <span class="dv">2</span>]</span>
-<span id="cb53-2"><a href="#cb53-2" aria-hidden="true" tabindex="-1"></a>original_quality <span class="sc">|&gt;</span></span>
-<span id="cb53-3"><a href="#cb53-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">factor_correlation =</span> factor_cor,</span>
-<span id="cb53-4"><a href="#cb53-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">fornell_larcker =</span> sqrt_AVE <span class="sc">&gt;</span> <span class="fu">abs</span>(factor_cor))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb54"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a>factor_cor <span class="ot">&lt;-</span> <span class="fu">lavInspect</span>(fit_original, <span class="st">&quot;cor.lv&quot;</span>)[<span class="dv">1</span>, <span class="dv">2</span>]</span>
+<span id="cb54-2"><a href="#cb54-2" aria-hidden="true" tabindex="-1"></a>original_quality <span class="sc">|&gt;</span></span>
+<span id="cb54-3"><a href="#cb54-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">factor_correlation =</span> factor_cor,</span>
+<span id="cb54-4"><a href="#cb54-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">fornell_larcker =</span> sqrt_AVE <span class="sc">&gt;</span> <span class="fu">abs</span>(factor_cor))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 2 × 6
   lhs                       CR   AVE sqrt_AVE factor_correlation fornell_larcker
@@ -6725,12 +6779,12 @@ q34  0.02 0.11 0.30 0.55 0.02 0.00</code></pre>
 <section id="review-the-four-item-employee-measurement-model" class="level2" data-number="7.3">
 <h2 data-number="7.3" class="anchored" data-anchor-id="review-the-four-item-employee-measurement-model"><span class="header-section-number">7.3</span> Review the four-item employee measurement model</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb55"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a>employee_model <span class="ot">&lt;-</span> <span class="st">&#39;</span></span>
-<span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies =~ q3 + q4 + q5 + q6</span></span>
-<span id="cb55-3"><a href="#cb55-3" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;</span></span>
-<span id="cb55-4"><a href="#cb55-4" aria-hidden="true" tabindex="-1"></a>fit_employee <span class="ot">&lt;-</span> <span class="fu">cfa</span>(employee_model, <span class="at">data =</span> d,</span>
-<span id="cb55-5"><a href="#cb55-5" aria-hidden="true" tabindex="-1"></a>                    <span class="at">estimator =</span> <span class="st">&quot;ML&quot;</span>, <span class="at">missing =</span> <span class="st">&quot;fiml&quot;</span>, <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb55-6"><a href="#cb55-6" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit_employee, <span class="at">fit.measures =</span> <span class="cn">TRUE</span>, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>employee_model <span class="ot">&lt;-</span> <span class="st">&#39;</span></span>
+<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies =~ q3 + q4 + q5 + q6</span></span>
+<span id="cb56-3"><a href="#cb56-3" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;</span></span>
+<span id="cb56-4"><a href="#cb56-4" aria-hidden="true" tabindex="-1"></a>fit_employee <span class="ot">&lt;-</span> <span class="fu">cfa</span>(employee_model, <span class="at">data =</span> d,</span>
+<span id="cb56-5"><a href="#cb56-5" aria-hidden="true" tabindex="-1"></a>                    <span class="at">estimator =</span> <span class="st">&quot;ML&quot;</span>, <span class="at">missing =</span> <span class="st">&quot;fiml&quot;</span>, <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb56-6"><a href="#cb56-6" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit_employee, <span class="at">fit.measures =</span> <span class="cn">TRUE</span>, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>lavaan 0.7-3 ended normally after 18 iterations
 
@@ -6849,7 +6903,7 @@ Variances:
     0.293    0.473
     1.000    1.000</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb57"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="fu">modindices</span>(fit_employee, <span class="at">sort. =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb58"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a><span class="fu">modindices</span>(fit_employee, <span class="at">sort. =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   lhs op rhs    mi    epc sepc.lv sepc.all sepc.nox
 20  q5 ~~  q6 8.527  0.079   0.079    0.342    0.342
@@ -6862,13 +6916,13 @@ Variances:
 </div>
 <p>M13 found that the original four-item employee CFA still had fit concerns. The Q3–Q4 modification was justified in M13 because courtesy and helpfulness are closely related aspects of interpersonal service that may share variance beyond the common factor. I retain that previously documented revision rather than searching for new modifications based on the structural results.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb59"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a>revised_model <span class="ot">&lt;-</span> <span class="st">&#39;</span></span>
-<span id="cb59-2"><a href="#cb59-2" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies =~ q3 + q4 + q5 + q6</span></span>
-<span id="cb59-3"><a href="#cb59-3" aria-hidden="true" tabindex="-1"></a><span class="st">  q3 ~~ q4</span></span>
-<span id="cb59-4"><a href="#cb59-4" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;</span></span>
-<span id="cb59-5"><a href="#cb59-5" aria-hidden="true" tabindex="-1"></a>fit_revised <span class="ot">&lt;-</span> <span class="fu">cfa</span>(revised_model, <span class="at">data =</span> d,</span>
-<span id="cb59-6"><a href="#cb59-6" aria-hidden="true" tabindex="-1"></a>                   <span class="at">estimator =</span> <span class="st">&quot;ML&quot;</span>, <span class="at">missing =</span> <span class="st">&quot;fiml&quot;</span>, <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb59-7"><a href="#cb59-7" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit_revised, <span class="at">fit.measures =</span> <span class="cn">TRUE</span>, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb60"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb60-1"><a href="#cb60-1" aria-hidden="true" tabindex="-1"></a>revised_model <span class="ot">&lt;-</span> <span class="st">&#39;</span></span>
+<span id="cb60-2"><a href="#cb60-2" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies =~ q3 + q4 + q5 + q6</span></span>
+<span id="cb60-3"><a href="#cb60-3" aria-hidden="true" tabindex="-1"></a><span class="st">  q3 ~~ q4</span></span>
+<span id="cb60-4"><a href="#cb60-4" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;</span></span>
+<span id="cb60-5"><a href="#cb60-5" aria-hidden="true" tabindex="-1"></a>fit_revised <span class="ot">&lt;-</span> <span class="fu">cfa</span>(revised_model, <span class="at">data =</span> d,</span>
+<span id="cb60-6"><a href="#cb60-6" aria-hidden="true" tabindex="-1"></a>                   <span class="at">estimator =</span> <span class="st">&quot;ML&quot;</span>, <span class="at">missing =</span> <span class="st">&quot;fiml&quot;</span>, <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb60-7"><a href="#cb60-7" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit_revised, <span class="at">fit.measures =</span> <span class="cn">TRUE</span>, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>lavaan 0.7-3 ended normally after 19 iterations
 
@@ -6995,24 +7049,23 @@ Variances:
     0.237    0.382
     1.000    1.000</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb61"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavTestLRT</span>(fit_employee, fit_revised)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb62"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(fit_employee, <span class="fu">c</span>(<span class="st">&quot;chisq&quot;</span>, <span class="st">&quot;df&quot;</span>, <span class="st">&quot;pvalue&quot;</span>, <span class="st">&quot;cfi&quot;</span>, <span class="st">&quot;tli&quot;</span>, <span class="st">&quot;rmsea&quot;</span>, <span class="st">&quot;srmr&quot;</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>
-Chi-Squared Difference Test
-
-             Df    AIC    BIC   Chisq Chisq diff Df diff Pr(&gt;Chisq)   
-fit_revised   1 841.82 878.90  3.6831                                 
-fit_employee  2 847.83 882.06 11.6966     8.0135       1   0.004643 **
----
-Signif. codes:  0 &#39;***&#39; 0.001 &#39;**&#39; 0.01 &#39;*&#39; 0.05 &#39;.&#39; 0.1 &#39; &#39; 1</code></pre>
+<pre><code> chisq     df pvalue    cfi    tli  rmsea   srmr 
+11.697  2.000  0.003  0.963  0.890  0.195  0.034 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb64"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(fit_revised, <span class="fu">c</span>(<span class="st">&quot;chisq&quot;</span>, <span class="st">&quot;df&quot;</span>, <span class="st">&quot;pvalue&quot;</span>, <span class="st">&quot;cfi&quot;</span>, <span class="st">&quot;tli&quot;</span>, <span class="st">&quot;rmsea&quot;</span>, <span class="st">&quot;srmr&quot;</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> chisq     df pvalue    cfi    tli  rmsea   srmr 
+ 3.683  1.000  0.055  0.990  0.939  0.145  0.018 </code></pre>
 </div>
 </div>
 <p>After allowing the Q3 and Q4 residuals to correlate, CFI = 0.99, TLI = 0.939, and SRMR = 0.018. These indices indicate better fit than the original four-item model. However, RMSEA = 0.145 remains high. Although the model has only one degree of freedom, I do not consider the revised factor fully validated. I retain the revision from M13 for exploratory analysis.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb63"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a>revised_loadings <span class="ot">&lt;-</span> <span class="fu">standardizedSolution</span>(fit_revised) <span class="sc">|&gt;</span></span>
-<span id="cb63-2"><a href="#cb63-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb63-3"><a href="#cb63-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;=~&quot;</span>)</span>
-<span id="cb63-4"><a href="#cb63-4" aria-hidden="true" tabindex="-1"></a>revised_loadings</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb66"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a>revised_loadings <span class="ot">&lt;-</span> <span class="fu">standardizedSolution</span>(fit_revised) <span class="sc">|&gt;</span></span>
+<span id="cb66-2"><a href="#cb66-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb66-3"><a href="#cb66-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;=~&quot;</span>)</span>
+<span id="cb66-4"><a href="#cb66-4" aria-hidden="true" tabindex="-1"></a>revised_loadings</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 4 × 9
   lhs                  op    rhs   est.std     se     z pvalue ci.lower ci.upper
@@ -7022,9 +7075,9 @@ Signif. codes:  0 &#39;***&#39; 0.001 &#39;**&#39; 0.01 &#39;*&#39; 0.05 &#39;.&
 3 Employee_Proficienc… =~    q5      0.812 0.0439  18.5      0    0.726    0.898
 4 Employee_Proficienc… =~    q6      0.786 0.0458  17.2      0    0.696    0.876</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb65"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Standardized observed-indicator residual covariance matrix.</span></span>
-<span id="cb65-2"><a href="#cb65-2" aria-hidden="true" tabindex="-1"></a>theta <span class="ot">&lt;-</span> <span class="fu">lavInspect</span>(fit_revised, <span class="st">&quot;std&quot;</span>)<span class="sc">$</span>theta</span>
-<span id="cb65-3"><a href="#cb65-3" aria-hidden="true" tabindex="-1"></a>theta</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb68"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Standardized observed-indicator residual covariance matrix.</span></span>
+<span id="cb68-2"><a href="#cb68-2" aria-hidden="true" tabindex="-1"></a>theta <span class="ot">&lt;-</span> <span class="fu">lavInspect</span>(fit_revised, <span class="st">&quot;std&quot;</span>)<span class="sc">$</span>theta</span>
+<span id="cb68-3"><a href="#cb68-3" aria-hidden="true" tabindex="-1"></a>theta</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>      q3    q4    q5    q6
 q3 0.578                  
@@ -7032,30 +7085,30 @@ q4 0.419 0.281
 q5 0.000 0.000 0.340      
 q6 0.000 0.000 0.000 0.382</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb67"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a>revised_quality <span class="ot">&lt;-</span> revised_loadings <span class="sc">|&gt;</span></span>
-<span id="cb67-2"><a href="#cb67-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">CR =</span> <span class="fu">sum</span>(est.std)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> (<span class="fu">sum</span>(est.std)<span class="sc">^</span><span class="dv">2</span> <span class="sc">+</span> <span class="fu">sum</span>(theta)),</span>
-<span id="cb67-3"><a href="#cb67-3" aria-hidden="true" tabindex="-1"></a>            <span class="at">AVE =</span> <span class="fu">mean</span>(est.std<span class="sc">^</span><span class="dv">2</span>))</span>
-<span id="cb67-4"><a href="#cb67-4" aria-hidden="true" tabindex="-1"></a>revised_quality</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb70"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a>revised_quality <span class="ot">&lt;-</span> revised_loadings <span class="sc">|&gt;</span></span>
+<span id="cb70-2"><a href="#cb70-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">CR =</span> <span class="fu">sum</span>(est.std)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> (<span class="fu">sum</span>(est.std)<span class="sc">^</span><span class="dv">2</span> <span class="sc">+</span> <span class="fu">sum</span>(theta)),</span>
+<span id="cb70-3"><a href="#cb70-3" aria-hidden="true" tabindex="-1"></a>            <span class="at">AVE =</span> <span class="fu">mean</span>(est.std<span class="sc">^</span><span class="dv">2</span>))</span>
+<span id="cb70-4"><a href="#cb70-4" aria-hidden="true" tabindex="-1"></a>revised_quality</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 1 × 2
      CR   AVE
   &lt;dbl&gt; &lt;dbl&gt;
 1 0.798 0.605</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb69"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_original, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb72"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_original, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] TRUE</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb71"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_employee, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb74"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_employee, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] TRUE</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb73"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_revised, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb76"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_revised, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] TRUE</code></pre>
 </div>
 </div>
-<p>The revised model has CR = 0.798 and AVE = 0.605. In this calculation, I use the standardized residual covariance matrix because the residuals of Q3 and Q4 are allowed to correlate. Summing the matrix includes the covariance twice, as in the formula used in M13. This is consistent with the M13 method, which converts the residual correlation into a covariance before calculating CR. The revised employee items have acceptable reliability and convergent validity, but the RMSEA result still requires caution. Since only one latent factor is retained, I cannot assess discriminant validity between two latent factors in the revised model.</p>
+<p>The revised model has CR = 0.798 and AVE = 0.605. I use the same reliability logic as in M13. Because the Q3 and Q4 residuals are allowed to correlate, the error term in the CR denominator must include their covariance twice. The standardized residual covariance matrix already expresses the residuals on the standardized indicator scale; I sum that matrix instead of treating a residual correlation as a covariance. The working guidelines for CR and AVE are .70 and .50, respectively. The revised employee items have acceptable reliability and convergent validity, but the RMSEA result still requires caution. With only one latent factor in the revised model, the original between-factor discriminant-validity comparison no longer applies.</p>
 </section>
 <section id="decision-before-structural-estimation" class="level2" data-number="7.4">
 <h2 data-number="7.4" class="anchored" data-anchor-id="decision-before-structural-estimation"><span class="header-section-number">7.4</span> Decision before structural estimation</h2>
@@ -7064,21 +7117,21 @@ q6 0.000 0.000 0.000 0.382</code></pre>
 <section id="step-2-combined-measurement-and-structural-model" class="level2" data-number="7.5">
 <h2 data-number="7.5" class="anchored" data-anchor-id="step-2-combined-measurement-and-structural-model"><span class="header-section-number">7.5</span> Step 2: Combined measurement and structural model</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb75"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a>sem_model <span class="ot">&lt;-</span> <span class="st">&#39;</span></span>
-<span id="cb75-2"><a href="#cb75-2" aria-hidden="true" tabindex="-1"></a><span class="st">  # Measurement model</span></span>
-<span id="cb75-3"><a href="#cb75-3" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies =~ q3 + q4 + q5 + q6</span></span>
-<span id="cb75-4"><a href="#cb75-4" aria-hidden="true" tabindex="-1"></a><span class="st">  q3 ~~ q4</span></span>
-<span id="cb75-5"><a href="#cb75-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb75-6"><a href="#cb75-6" aria-hidden="true" tabindex="-1"></a><span class="st">  # Structural model</span></span>
-<span id="cb75-7"><a href="#cb75-7" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies ~ r_emp*residence</span></span>
-<span id="cb75-8"><a href="#cb75-8" aria-hidden="true" tabindex="-1"></a><span class="st">  q32 ~ a*Employee_Proficiencies + l_prompt*loan_status + r_prompt*residence</span></span>
-<span id="cb75-9"><a href="#cb75-9" aria-hidden="true" tabindex="-1"></a><span class="st">  q37r ~ b*q32 + cprime*Employee_Proficiencies + l_overall*loan_status + r_overall*residence</span></span>
-<span id="cb75-10"><a href="#cb75-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb75-11"><a href="#cb75-11" aria-hidden="true" tabindex="-1"></a><span class="st">  # Indirect and total effects</span></span>
-<span id="cb75-12"><a href="#cb75-12" aria-hidden="true" tabindex="-1"></a><span class="st">  indirect := a*b</span></span>
-<span id="cb75-13"><a href="#cb75-13" aria-hidden="true" tabindex="-1"></a><span class="st">  total := cprime + a*b</span></span>
-<span id="cb75-14"><a href="#cb75-14" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;</span></span>
-<span id="cb75-15"><a href="#cb75-15" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(sem_model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb78"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a>sem_model <span class="ot">&lt;-</span> <span class="st">&#39;</span></span>
+<span id="cb78-2"><a href="#cb78-2" aria-hidden="true" tabindex="-1"></a><span class="st">  # Measurement model</span></span>
+<span id="cb78-3"><a href="#cb78-3" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies =~ q3 + q4 + q5 + q6</span></span>
+<span id="cb78-4"><a href="#cb78-4" aria-hidden="true" tabindex="-1"></a><span class="st">  q3 ~~ q4</span></span>
+<span id="cb78-5"><a href="#cb78-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb78-6"><a href="#cb78-6" aria-hidden="true" tabindex="-1"></a><span class="st">  # Structural model</span></span>
+<span id="cb78-7"><a href="#cb78-7" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies ~ r_emp*residence</span></span>
+<span id="cb78-8"><a href="#cb78-8" aria-hidden="true" tabindex="-1"></a><span class="st">  q32 ~ a*Employee_Proficiencies + l_prompt*loan_status + r_prompt*residence</span></span>
+<span id="cb78-9"><a href="#cb78-9" aria-hidden="true" tabindex="-1"></a><span class="st">  q37r ~ b*q32 + cprime*Employee_Proficiencies + l_overall*loan_status + r_overall*residence</span></span>
+<span id="cb78-10"><a href="#cb78-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb78-11"><a href="#cb78-11" aria-hidden="true" tabindex="-1"></a><span class="st">  # Indirect and total effects</span></span>
+<span id="cb78-12"><a href="#cb78-12" aria-hidden="true" tabindex="-1"></a><span class="st">  indirect := a*b</span></span>
+<span id="cb78-13"><a href="#cb78-13" aria-hidden="true" tabindex="-1"></a><span class="st">  total := cprime + a*b</span></span>
+<span id="cb78-14"><a href="#cb78-14" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;</span></span>
+<span id="cb78-15"><a href="#cb78-15" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(sem_model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
   # Measurement model
@@ -7094,20 +7147,20 @@ q6 0.000 0.000 0.000 0.382</code></pre>
   indirect := a*b
   total := cprime + a*b</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb77"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a>sem_data <span class="ot">&lt;-</span> d <span class="sc">|&gt;</span></span>
-<span id="cb77-2"><a href="#cb77-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>(loan_status, residence)</span>
-<span id="cb77-3"><a href="#cb77-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb77-4"><a href="#cb77-4" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(d)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb80"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb80-1"><a href="#cb80-1" aria-hidden="true" tabindex="-1"></a>sem_data <span class="ot">&lt;-</span> d <span class="sc">|&gt;</span></span>
+<span id="cb80-2"><a href="#cb80-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>(loan_status, residence)</span>
+<span id="cb80-3"><a href="#cb80-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb80-4"><a href="#cb80-4" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(d)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 128</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb79"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb79-1"><a href="#cb79-1" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(sem_data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb82"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb82-1"><a href="#cb82-1" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(sem_data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 128</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb81"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a>fit_sem <span class="ot">&lt;-</span> <span class="fu">sem</span>(sem_model, <span class="at">data =</span> sem_data, <span class="at">estimator =</span> <span class="st">&quot;ML&quot;</span>,</span>
-<span id="cb81-2"><a href="#cb81-2" aria-hidden="true" tabindex="-1"></a>               <span class="at">missing =</span> <span class="st">&quot;fiml&quot;</span>, <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb81-3"><a href="#cb81-3" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit_sem, <span class="at">fit.measures =</span> <span class="cn">TRUE</span>, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">rsquare =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb84"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a>fit_sem <span class="ot">&lt;-</span> <span class="fu">sem</span>(sem_model, <span class="at">data =</span> sem_data, <span class="at">estimator =</span> <span class="st">&quot;ML&quot;</span>,</span>
+<span id="cb84-2"><a href="#cb84-2" aria-hidden="true" tabindex="-1"></a>               <span class="at">missing =</span> <span class="st">&quot;fiml&quot;</span>, <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb84-3"><a href="#cb84-3" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit_sem, <span class="at">fit.measures =</span> <span class="cn">TRUE</span>, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">rsquare =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>lavaan 0.7-3 ended normally after 52 iterations
 
@@ -7294,7 +7347,7 @@ Defined Parameters:
    be more accurate.</code></pre>
 </div>
 </div>
-<p>I use ML, FIML and <code>std.lv = TRUE</code>, consistent with my M13 analysis. I request the standardized estimates, fit measures, R-squared values and confidence intervals. The coefficients for loan status and residence compare the groups defined in the data preparation section, with the other predictors held constant.</p>
+<p>I use ML, FIML and <code>std.lv = TRUE</code>, consistent with my M13 analysis. I request the standardized estimates, fit measures, R-squared values and confidence intervals. All 128 records remain after checking loan status and residence. The unstandardized coefficients of the binary controls represent adjusted differences between the groups defined in the data preparation section. I report standardized coefficients in the hypothesis table to compare the relationships, and use the confidence intervals and p-values from <code>lavaan</code> to assess the evidence.</p>
 </section>
 </section>
 <section id="results" class="level1" data-number="8">
@@ -7302,18 +7355,18 @@ Defined Parameters:
 <section id="measurement-review-within-the-combined-sem" class="level2" data-number="8.1">
 <h2 data-number="8.1" class="anchored" data-anchor-id="measurement-review-within-the-combined-sem"><span class="header-section-number">8.1</span> Measurement review within the combined SEM</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb84"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;converged&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb87"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;converged&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] TRUE</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb86"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb89"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb89-1"><a href="#cb89-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] TRUE</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb88"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a><span class="fu">standardizedSolution</span>(fit_sem) <span class="sc">|&gt;</span></span>
-<span id="cb88-2"><a href="#cb88-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb88-3"><a href="#cb88-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;=~&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb88-4"><a href="#cb88-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb91"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb91-1"><a href="#cb91-1" aria-hidden="true" tabindex="-1"></a><span class="fu">standardizedSolution</span>(fit_sem) <span class="sc">|&gt;</span></span>
+<span id="cb91-2"><a href="#cb91-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb91-3"><a href="#cb91-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;=~&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb91-4"><a href="#cb91-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 4 × 10
   lhs                    op    rhs   label est.std     se     z pvalue ci.lower
@@ -7330,24 +7383,24 @@ Defined Parameters:
 4    0.885</code></pre>
 </div>
 </div>
-<p>The convergence and admissibility checks indicate whether the model has a usable solution. The four employee indicators should still be examined in the combined model, not just in the standalone CFA. Even if the combined SEM fits well, this does not resolve the earlier concern about the original operational-effectiveness construct.</p>
+<p>The convergence and admissibility checks are TRUE and TRUE, respectively. The four employee items continue to show positive factor loadings, suggesting that courtesy, helpfulness, professionalism and availability remain meaningful indicators of employee proficiencies. However, these results do not remove the measurement concerns identified in the earlier CFA, particularly the elevated RMSEA.</p>
 </section>
 <section id="structural-model-fit" class="level2" data-number="8.2">
 <h2 data-number="8.2" class="anchored" data-anchor-id="structural-model-fit"><span class="header-section-number">8.2</span> Structural model fit</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb90"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(fit_sem, <span class="fu">c</span>(<span class="st">&quot;chisq&quot;</span>, <span class="st">&quot;df&quot;</span>, <span class="st">&quot;pvalue&quot;</span>, <span class="st">&quot;cfi&quot;</span>, <span class="st">&quot;tli&quot;</span>, <span class="st">&quot;rmsea&quot;</span>,</span>
-<span id="cb90-2"><a href="#cb90-2" aria-hidden="true" tabindex="-1"></a>                       <span class="st">&quot;rmsea.ci.lower&quot;</span>, <span class="st">&quot;rmsea.ci.upper&quot;</span>, <span class="st">&quot;srmr&quot;</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb93"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb93-1"><a href="#cb93-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(fit_sem, <span class="fu">c</span>(<span class="st">&quot;chisq&quot;</span>, <span class="st">&quot;df&quot;</span>, <span class="st">&quot;pvalue&quot;</span>, <span class="st">&quot;cfi&quot;</span>, <span class="st">&quot;tli&quot;</span>, <span class="st">&quot;rmsea&quot;</span>,</span>
+<span id="cb93-2"><a href="#cb93-2" aria-hidden="true" tabindex="-1"></a>                       <span class="st">&quot;rmsea.ci.lower&quot;</span>, <span class="st">&quot;rmsea.ci.upper&quot;</span>, <span class="st">&quot;srmr&quot;</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>         chisq             df         pvalue            cfi            tli 
         14.988         14.000          0.379          0.997          0.994 
          rmsea rmsea.ci.lower rmsea.ci.upper           srmr 
          0.023          0.000          0.090          0.031 </code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb92"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;nobs&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb95"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb95-1"><a href="#cb95-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;nobs&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 128</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb94"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb94-1"><a href="#cb94-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;r2&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb97"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb97-1"><a href="#cb97-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_sem, <span class="st">&quot;r2&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>                    q3                     q4                     q5 
                  0.381                  0.746                  0.604 
@@ -7362,7 +7415,7 @@ Employee_Proficiencies
 <section id="hypothesis-testing" class="level2" data-number="8.3">
 <h2 data-number="8.3" class="anchored" data-anchor-id="hypothesis-testing"><span class="header-section-number">8.3</span> Hypothesis testing</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb96"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb96-1"><a href="#cb96-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(fit_sem, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb99"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb99-1"><a href="#cb99-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(fit_sem, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>                      lhs op                    rhs     label    est    se
 1  Employee_Proficiencies =~                     q3            0.402 0.058
@@ -7435,7 +7488,7 @@ Employee_Proficiencies
 33  1.723  0.085   -0.007    0.106  0.050   0.069   0.069
 34  7.240  0.000    0.334    0.582  0.461   0.633   0.633</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb98"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb98-1"><a href="#cb98-1" aria-hidden="true" tabindex="-1"></a><span class="fu">standardizedSolution</span>(fit_sem, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb101"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a><span class="fu">standardizedSolution</span>(fit_sem, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>                      lhs op                    rhs     label est.std    se
 1  Employee_Proficiencies =~                     q3             0.617 0.067
@@ -7508,11 +7561,11 @@ Employee_Proficiencies
 33  1.745  0.081   -0.008    0.146
 34  9.885  0.000    0.508    0.759</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb100"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb100-1"><a href="#cb100-1" aria-hidden="true" tabindex="-1"></a>paths <span class="ot">&lt;-</span> <span class="fu">standardizedSolution</span>(fit_sem, <span class="at">ci =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
-<span id="cb100-2"><a href="#cb100-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb100-3"><a href="#cb100-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;~&quot;</span>, <span class="st">&quot;:=&quot;</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb100-4"><a href="#cb100-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">path_id =</span> <span class="fu">if_else</span>(op <span class="sc">==</span> <span class="st">&quot;:=&quot;</span>, lhs, label))</span>
-<span id="cb100-5"><a href="#cb100-5" aria-hidden="true" tabindex="-1"></a>paths <span class="sc">|&gt;</span> <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb103"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb103-1"><a href="#cb103-1" aria-hidden="true" tabindex="-1"></a>paths <span class="ot">&lt;-</span> <span class="fu">standardizedSolution</span>(fit_sem, <span class="at">ci =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb103-2"><a href="#cb103-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb103-3"><a href="#cb103-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;~&quot;</span>, <span class="st">&quot;:=&quot;</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb103-4"><a href="#cb103-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">path_id =</span> <span class="fu">if_else</span>(op <span class="sc">==</span> <span class="st">&quot;:=&quot;</span>, lhs, label))</span>
+<span id="cb103-5"><a href="#cb103-5" aria-hidden="true" tabindex="-1"></a>paths <span class="sc">|&gt;</span> <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 10 × 11
    lhs                    op    rhs                    label     est.std     se
@@ -7543,43 +7596,43 @@ Employee_Proficiencies
 </div>
 <p>The native estimates provide standardized coefficients, standard errors, confidence intervals and p-values. I use a two-sided .05 significance level and require a positive coefficient for the directional propositions. The confidence intervals and p-values below refer to the standardized estimates.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb102"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a>hypothesis_table <span class="ot">&lt;-</span> paths <span class="sc">|&gt;</span></span>
-<span id="cb102-2"><a href="#cb102-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb102-3"><a href="#cb102-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">hypothesis =</span> <span class="fu">case_when</span>(</span>
-<span id="cb102-4"><a href="#cb102-4" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;r_emp&quot;</span> <span class="sc">~</span> <span class="st">&quot;R4a&quot;</span>, path_id <span class="sc">==</span> <span class="st">&quot;a&quot;</span> <span class="sc">~</span> <span class="st">&quot;P1&quot;</span>,</span>
-<span id="cb102-5"><a href="#cb102-5" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;b&quot;</span> <span class="sc">~</span> <span class="st">&quot;H5b&quot;</span>, path_id <span class="sc">==</span> <span class="st">&quot;cprime&quot;</span> <span class="sc">~</span> <span class="st">&quot;P2&quot;</span>,</span>
-<span id="cb102-6"><a href="#cb102-6" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">~</span> <span class="st">&quot;P3&quot;</span>, path_id <span class="sc">==</span> <span class="st">&quot;r_prompt&quot;</span> <span class="sc">~</span> <span class="st">&quot;R4c (partial)&quot;</span>,</span>
-<span id="cb102-7"><a href="#cb102-7" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;r_overall&quot;</span> <span class="sc">~</span> <span class="st">&quot;R4c (extension)&quot;</span>,</span>
-<span id="cb102-8"><a href="#cb102-8" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;l_prompt&quot;</span>, <span class="st">&quot;l_overall&quot;</span>) <span class="sc">~</span> <span class="st">&quot;Control&quot;</span>,</span>
-<span id="cb102-9"><a href="#cb102-9" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">~</span> <span class="st">&quot;Total association&quot;</span></span>
-<span id="cb102-10"><a href="#cb102-10" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb102-11"><a href="#cb102-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">path =</span> <span class="fu">case_when</span>(</span>
-<span id="cb102-12"><a href="#cb102-12" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">~</span> <span class="st">&quot;Employee proficiencies → Q32 → Q37r&quot;</span>,</span>
-<span id="cb102-13"><a href="#cb102-13" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">~</span> <span class="st">&quot;Employee proficiencies → Q37r (total)&quot;</span>,</span>
-<span id="cb102-14"><a href="#cb102-14" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="fu">str_c</span>(rhs, <span class="st">&quot; → &quot;</span>, lhs)</span>
-<span id="cb102-15"><a href="#cb102-15" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb102-16"><a href="#cb102-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">expected =</span> <span class="fu">if_else</span>(path_id <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;a&quot;</span>, <span class="st">&quot;b&quot;</span>, <span class="st">&quot;cprime&quot;</span>, <span class="st">&quot;indirect&quot;</span>),</span>
-<span id="cb102-17"><a href="#cb102-17" aria-hidden="true" tabindex="-1"></a>                       <span class="st">&quot;Positive&quot;</span>, <span class="st">&quot;Non-directional&quot;</span>),</span>
-<span id="cb102-18"><a href="#cb102-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">decision =</span> <span class="fu">case_when</span>(</span>
-<span id="cb102-19"><a href="#cb102-19" aria-hidden="true" tabindex="-1"></a>      expected <span class="sc">==</span> <span class="st">&quot;Positive&quot;</span> <span class="sc">&amp;</span> est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">&amp;</span> pvalue <span class="sc">&lt;</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Supported (exploratory)&quot;</span>,</span>
-<span id="cb102-20"><a href="#cb102-20" aria-hidden="true" tabindex="-1"></a>      expected <span class="sc">==</span> <span class="st">&quot;Positive&quot;</span> <span class="sc">~</span> <span class="st">&quot;Not supported&quot;</span>,</span>
-<span id="cb102-21"><a href="#cb102-21" aria-hidden="true" tabindex="-1"></a>      pvalue <span class="sc">&lt;</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Evidence of association&quot;</span>,</span>
-<span id="cb102-22"><a href="#cb102-22" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="st">&quot;No clear evidence&quot;</span></span>
-<span id="cb102-23"><a href="#cb102-23" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb102-24"><a href="#cb102-24" aria-hidden="true" tabindex="-1"></a>    <span class="at">interpretation =</span> <span class="fu">case_when</span>(</span>
-<span id="cb102-25"><a href="#cb102-25" aria-hidden="true" tabindex="-1"></a>      pvalue <span class="sc">&gt;=</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Insufficient evidence of a unique association&quot;</span>,</span>
-<span id="cb102-26"><a href="#cb102-26" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">&amp;</span> est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">&quot;Positive indirect association through Q32&quot;</span>,</span>
-<span id="cb102-27"><a href="#cb102-27" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">~</span> <span class="st">&quot;Negative indirect association through Q32&quot;</span>,</span>
-<span id="cb102-28"><a href="#cb102-28" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">&amp;</span> est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">&quot;Positive combined direct and indirect association&quot;</span>,</span>
-<span id="cb102-29"><a href="#cb102-29" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">~</span> <span class="st">&quot;Negative combined direct and indirect association&quot;</span>,</span>
-<span id="cb102-30"><a href="#cb102-30" aria-hidden="true" tabindex="-1"></a>      est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">&quot;Positive adjusted association&quot;</span>,</span>
-<span id="cb102-31"><a href="#cb102-31" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="st">&quot;Negative adjusted association&quot;</span></span>
-<span id="cb102-32"><a href="#cb102-32" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb102-33"><a href="#cb102-33" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb102-34"><a href="#cb102-34" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(hypothesis, path, expected, <span class="at">Beta =</span> est.std, <span class="at">SE =</span> se,</span>
-<span id="cb102-35"><a href="#cb102-35" aria-hidden="true" tabindex="-1"></a>         <span class="at">CI_lower =</span> ci.lower, <span class="at">CI_upper =</span> ci.upper, <span class="at">p =</span> pvalue, decision, interpretation)</span>
-<span id="cb102-36"><a href="#cb102-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb102-37"><a href="#cb102-37" aria-hidden="true" tabindex="-1"></a>hypothesis_table <span class="sc">|&gt;</span> <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb105"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb105-1"><a href="#cb105-1" aria-hidden="true" tabindex="-1"></a>hypothesis_table <span class="ot">&lt;-</span> paths <span class="sc">|&gt;</span></span>
+<span id="cb105-2"><a href="#cb105-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb105-3"><a href="#cb105-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">hypothesis =</span> <span class="fu">case_when</span>(</span>
+<span id="cb105-4"><a href="#cb105-4" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;r_emp&quot;</span> <span class="sc">~</span> <span class="st">&quot;R4a&quot;</span>, path_id <span class="sc">==</span> <span class="st">&quot;a&quot;</span> <span class="sc">~</span> <span class="st">&quot;P1&quot;</span>,</span>
+<span id="cb105-5"><a href="#cb105-5" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;b&quot;</span> <span class="sc">~</span> <span class="st">&quot;H5b&quot;</span>, path_id <span class="sc">==</span> <span class="st">&quot;cprime&quot;</span> <span class="sc">~</span> <span class="st">&quot;P2&quot;</span>,</span>
+<span id="cb105-6"><a href="#cb105-6" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">~</span> <span class="st">&quot;P3&quot;</span>, path_id <span class="sc">==</span> <span class="st">&quot;r_prompt&quot;</span> <span class="sc">~</span> <span class="st">&quot;R4c (partial)&quot;</span>,</span>
+<span id="cb105-7"><a href="#cb105-7" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;r_overall&quot;</span> <span class="sc">~</span> <span class="st">&quot;R4c (extension)&quot;</span>,</span>
+<span id="cb105-8"><a href="#cb105-8" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;l_prompt&quot;</span>, <span class="st">&quot;l_overall&quot;</span>) <span class="sc">~</span> <span class="st">&quot;Control&quot;</span>,</span>
+<span id="cb105-9"><a href="#cb105-9" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">~</span> <span class="st">&quot;Total association&quot;</span></span>
+<span id="cb105-10"><a href="#cb105-10" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb105-11"><a href="#cb105-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">path =</span> <span class="fu">case_when</span>(</span>
+<span id="cb105-12"><a href="#cb105-12" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">~</span> <span class="st">&quot;Employee proficiencies → Q32 → Q37r&quot;</span>,</span>
+<span id="cb105-13"><a href="#cb105-13" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">~</span> <span class="st">&quot;Employee proficiencies → Q37r (total)&quot;</span>,</span>
+<span id="cb105-14"><a href="#cb105-14" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="fu">str_c</span>(rhs, <span class="st">&quot; → &quot;</span>, lhs)</span>
+<span id="cb105-15"><a href="#cb105-15" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb105-16"><a href="#cb105-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">expected =</span> <span class="fu">if_else</span>(path_id <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;a&quot;</span>, <span class="st">&quot;b&quot;</span>, <span class="st">&quot;cprime&quot;</span>, <span class="st">&quot;indirect&quot;</span>),</span>
+<span id="cb105-17"><a href="#cb105-17" aria-hidden="true" tabindex="-1"></a>                       <span class="st">&quot;Positive&quot;</span>, <span class="st">&quot;Non-directional&quot;</span>),</span>
+<span id="cb105-18"><a href="#cb105-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">decision =</span> <span class="fu">case_when</span>(</span>
+<span id="cb105-19"><a href="#cb105-19" aria-hidden="true" tabindex="-1"></a>      expected <span class="sc">==</span> <span class="st">&quot;Positive&quot;</span> <span class="sc">&amp;</span> est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">&amp;</span> pvalue <span class="sc">&lt;</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Supported (exploratory)&quot;</span>,</span>
+<span id="cb105-20"><a href="#cb105-20" aria-hidden="true" tabindex="-1"></a>      expected <span class="sc">==</span> <span class="st">&quot;Positive&quot;</span> <span class="sc">~</span> <span class="st">&quot;Not supported&quot;</span>,</span>
+<span id="cb105-21"><a href="#cb105-21" aria-hidden="true" tabindex="-1"></a>      pvalue <span class="sc">&lt;</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Evidence of association&quot;</span>,</span>
+<span id="cb105-22"><a href="#cb105-22" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="st">&quot;No clear evidence&quot;</span></span>
+<span id="cb105-23"><a href="#cb105-23" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb105-24"><a href="#cb105-24" aria-hidden="true" tabindex="-1"></a>    <span class="at">interpretation =</span> <span class="fu">case_when</span>(</span>
+<span id="cb105-25"><a href="#cb105-25" aria-hidden="true" tabindex="-1"></a>      pvalue <span class="sc">&gt;=</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Insufficient evidence of a unique association&quot;</span>,</span>
+<span id="cb105-26"><a href="#cb105-26" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">&amp;</span> est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">&quot;Positive indirect association through Q32&quot;</span>,</span>
+<span id="cb105-27"><a href="#cb105-27" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;indirect&quot;</span> <span class="sc">~</span> <span class="st">&quot;Negative indirect association through Q32&quot;</span>,</span>
+<span id="cb105-28"><a href="#cb105-28" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">&amp;</span> est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">&quot;Positive combined direct and indirect association&quot;</span>,</span>
+<span id="cb105-29"><a href="#cb105-29" aria-hidden="true" tabindex="-1"></a>      path_id <span class="sc">==</span> <span class="st">&quot;total&quot;</span> <span class="sc">~</span> <span class="st">&quot;Negative combined direct and indirect association&quot;</span>,</span>
+<span id="cb105-30"><a href="#cb105-30" aria-hidden="true" tabindex="-1"></a>      est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">&quot;Positive adjusted association&quot;</span>,</span>
+<span id="cb105-31"><a href="#cb105-31" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="st">&quot;Negative adjusted association&quot;</span></span>
+<span id="cb105-32"><a href="#cb105-32" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb105-33"><a href="#cb105-33" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb105-34"><a href="#cb105-34" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(hypothesis, path, expected, <span class="at">Beta =</span> est.std, <span class="at">SE =</span> se,</span>
+<span id="cb105-35"><a href="#cb105-35" aria-hidden="true" tabindex="-1"></a>         <span class="at">CI_lower =</span> ci.lower, <span class="at">CI_upper =</span> ci.upper, <span class="at">p =</span> pvalue, decision, interpretation)</span>
+<span id="cb105-36"><a href="#cb105-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb105-37"><a href="#cb105-37" aria-hidden="true" tabindex="-1"></a>hypothesis_table <span class="sc">|&gt;</span> <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 10 × 10
    hypothesis        path                                  expected       
@@ -7619,7 +7672,7 @@ Employee_Proficiencies
  9 Insufficient evidence of a unique association    
 10 Positive combined direct and indirect association</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb104"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb104-1"><a href="#cb104-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(hypothesis_table, <span class="at">digits =</span> <span class="dv">3</span>, <span class="at">caption =</span> <span class="st">&quot;Structural hypothesis-testing summary (supplement to native output)&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb107"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(hypothesis_table, <span class="at">digits =</span> <span class="dv">3</span>, <span class="at">caption =</span> <span class="st">&quot;Structural hypothesis-testing summary (supplement to native output)&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Structural hypothesis-testing summary (supplement to native output)</caption>
@@ -7783,9 +7836,9 @@ Employee_Proficiencies
 <section id="direct-indirect-and-total-associations" class="level2" data-number="8.4">
 <h2 data-number="8.4" class="anchored" data-anchor-id="direct-indirect-and-total-associations"><span class="header-section-number">8.4</span> Direct, indirect and total associations</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb105"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb105-1"><a href="#cb105-1" aria-hidden="true" tabindex="-1"></a>paths <span class="sc">|&gt;</span></span>
-<span id="cb105-2"><a href="#cb105-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(path_id <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;cprime&quot;</span>, <span class="st">&quot;indirect&quot;</span>, <span class="st">&quot;total&quot;</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb105-3"><a href="#cb105-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(path_id, est.std, se, ci.lower, ci.upper, pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb108"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb108-1"><a href="#cb108-1" aria-hidden="true" tabindex="-1"></a>paths <span class="sc">|&gt;</span></span>
+<span id="cb108-2"><a href="#cb108-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(path_id <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;cprime&quot;</span>, <span class="st">&quot;indirect&quot;</span>, <span class="st">&quot;total&quot;</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb108-3"><a href="#cb108-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(path_id, est.std, se, ci.lower, ci.upper, pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 3 × 6
   path_id  est.std     se ci.lower ci.upper   pvalue
@@ -7794,10 +7847,10 @@ Employee_Proficiencies
 2 indirect  0.0689 0.0395 -0.00849    0.146 8.10e- 2
 3 total     0.633  0.0641  0.508      0.759 0       </code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb107"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(fit_sem, <span class="at">ci =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
-<span id="cb107-2"><a href="#cb107-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
-<span id="cb107-3"><a href="#cb107-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(label <span class="sc">==</span> <span class="st">&quot;cprime&quot;</span> <span class="sc">|</span> op <span class="sc">==</span> <span class="st">&quot;:=&quot;</span>) <span class="sc">|&gt;</span></span>
-<span id="cb107-4"><a href="#cb107-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb110"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb110-1"><a href="#cb110-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(fit_sem, <span class="at">ci =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb110-2"><a href="#cb110-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb110-3"><a href="#cb110-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(label <span class="sc">==</span> <span class="st">&quot;cprime&quot;</span> <span class="sc">|</span> op <span class="sc">==</span> <span class="st">&quot;:=&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb110-4"><a href="#cb110-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 3 × 10
   lhs      op    rhs                    label       est     se     z   pvalue
@@ -7819,7 +7872,7 @@ Employee_Proficiencies
 <section id="limited-model-review" class="level2" data-number="8.5">
 <h2 data-number="8.5" class="anchored" data-anchor-id="limited-model-review"><span class="header-section-number">8.5</span> Limited model review</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb109"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb109-1"><a href="#cb109-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavResiduals</span>(fit_sem, <span class="at">type =</span> <span class="st">&quot;cor&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb112"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb112-1"><a href="#cb112-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavResiduals</span>(fit_sem, <span class="at">type =</span> <span class="st">&quot;cor&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>$type
 [1] &quot;cor.bollen&quot;
@@ -7872,7 +7925,7 @@ ucrmr.closefit.h0.value  0.050   0.050  0.050
 ucrmr.closefit.z        -1.544 -12.588 -1.751
 ucrmr.closefit.pvalue    0.939   1.000  0.960</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb111"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb111-1"><a href="#cb111-1" aria-hidden="true" tabindex="-1"></a><span class="fu">modindices</span>(fit_sem, <span class="at">sort. =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb114"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb114-1"><a href="#cb114-1" aria-hidden="true" tabindex="-1"></a><span class="fu">modindices</span>(fit_sem, <span class="at">sort. =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>                      lhs op                    rhs    mi    epc sepc.lv
 35                     q3 ~~                     q5 6.958  0.055   0.055
@@ -7930,19 +7983,625 @@ ucrmr.closefit.pvalue    0.939   1.000  0.960</code></pre>
 60    0.000    0.000</code></pre>
 </div>
 </div>
-<p>The largest modification indices in my earlier run were for the residual covariances between Q3 and Q5 (6.958) and between Q4 and Q37r (5.159). The largest absolute residual correlation was about .090, between Q3 and Q5. This suggests that there is still some local misfit, particularly among the employee items. I do not add a covariance between helpfulness and the overall rating because the model already includes the employee-proficiency path to Q37r, and the case does not provide a separate reason for correlating their residuals. I retain the M13 specification rather than making further changes based on the same sample.</p>
+<p>The two largest modification indices are for the residual covariances between Q3 and Q5 (6.958) and between Q4 and Q37r (5.159). The largest absolute residual correlation is approximately .090, between Q3 and Q5. Although some local misfit remains, I do not find sufficient theoretical justification in Case 31 to introduce additional residual covariances. I therefore retain the measurement specification from M13.</p>
+</section>
+<section id="alternative-structural-model-h5ah5d-at-the-item-level" class="level2" data-number="8.6">
+<h2 data-number="8.6" class="anchored" data-anchor-id="alternative-structural-model-h5ah5d-at-the-item-level"><span class="header-section-number">8.6</span> Alternative structural model: H5a–H5d at the item level</h2>
+<p>The primary model focuses on Q32 because of the M13 measurement results. To examine the original H5a–H5d hypotheses more directly, I also use the item-level model suggested in the assignment instructions. The four operational items enter as separate observed predictors rather than as indicators of a latent construct. I keep the revised employee measurement specification from M13 and include employee proficiencies, loan status and residence as additional predictors of Q37r. Unlike the primary model, this model does not propose an indirect pathway through Q32. Its purpose is to assess the individual relationships specified in H5a–H5d.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb116"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb116-1"><a href="#cb116-1" aria-hidden="true" tabindex="-1"></a>item_level_model <span class="ot">&lt;-</span> <span class="st">&#39;</span></span>
+<span id="cb116-2"><a href="#cb116-2" aria-hidden="true" tabindex="-1"></a><span class="st">  Employee_Proficiencies =~ q3 + q4 + q5 + q6</span></span>
+<span id="cb116-3"><a href="#cb116-3" aria-hidden="true" tabindex="-1"></a><span class="st">  q3 ~~ q4</span></span>
+<span id="cb116-4"><a href="#cb116-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb116-5"><a href="#cb116-5" aria-hidden="true" tabindex="-1"></a><span class="st">  q37r ~ q31 + q32 + q33 + q34 +</span></span>
+<span id="cb116-6"><a href="#cb116-6" aria-hidden="true" tabindex="-1"></a><span class="st">         Employee_Proficiencies + loan_status + residence</span></span>
+<span id="cb116-7"><a href="#cb116-7" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;</span></span>
+<span id="cb116-8"><a href="#cb116-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb116-9"><a href="#cb116-9" aria-hidden="true" tabindex="-1"></a>item_level_data <span class="ot">&lt;-</span> d <span class="sc">|&gt;</span></span>
+<span id="cb116-10"><a href="#cb116-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>(q31, q32, q33, q34, loan_status, residence)</span>
+<span id="cb116-11"><a href="#cb116-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb116-12"><a href="#cb116-12" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(item_level_data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 128</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb118"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb118-1"><a href="#cb118-1" aria-hidden="true" tabindex="-1"></a>fit_item_level <span class="ot">&lt;-</span> <span class="fu">sem</span>(</span>
+<span id="cb118-2"><a href="#cb118-2" aria-hidden="true" tabindex="-1"></a>  item_level_model,</span>
+<span id="cb118-3"><a href="#cb118-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> item_level_data,</span>
+<span id="cb118-4"><a href="#cb118-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">estimator =</span> <span class="st">&quot;ML&quot;</span>,</span>
+<span id="cb118-5"><a href="#cb118-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">missing =</span> <span class="st">&quot;fiml&quot;</span>,</span>
+<span id="cb118-6"><a href="#cb118-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">std.lv =</span> <span class="cn">TRUE</span></span>
+<span id="cb118-7"><a href="#cb118-7" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb118-8"><a href="#cb118-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb118-9"><a href="#cb118-9" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(</span>
+<span id="cb118-10"><a href="#cb118-10" aria-hidden="true" tabindex="-1"></a>  fit_item_level,</span>
+<span id="cb118-11"><a href="#cb118-11" aria-hidden="true" tabindex="-1"></a>  <span class="at">fit.measures =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb118-12"><a href="#cb118-12" aria-hidden="true" tabindex="-1"></a>  <span class="at">standardized =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb118-13"><a href="#cb118-13" aria-hidden="true" tabindex="-1"></a>  <span class="at">rsquare =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb118-14"><a href="#cb118-14" aria-hidden="true" tabindex="-1"></a>  <span class="at">ci =</span> <span class="cn">TRUE</span></span>
+<span id="cb118-15"><a href="#cb118-15" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.7-3 ended normally after 41 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        22
+
+  Number of observations                           128
+  Number of missing patterns                         2
+
+Model Test User Model:
+                                                      
+  Test statistic                                77.679
+  Degrees of freedom                                28
+  P-value (Chi-square)                           0.000
+                                                      
+  Browne&#39;s residual (NT model-based) test             
+  Test statistic                                34.140
+  Degrees of freedom                                28
+  P-value (Chi-square)                           0.196
+
+Model Test Baseline Model:
+
+  Test statistic                               410.298
+  Degrees of freedom                                40
+  P-value                                        0.000
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.866
+  Tucker-Lewis Index (TLI)                       0.808
+                                                      
+  Robust Comparative Fit Index (CFI)             0.867
+  Robust Tucker-Lewis Index (TLI)                0.811
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)               -507.565
+  Loglikelihood unrestricted model (H1)       -468.726
+                                                      
+  Akaike (AIC)                                1059.130
+  Bayesian (BIC)                              1121.875
+  Sample-size adjusted Bayesian (SABIC)       1052.299
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.118
+  90 Percent confidence interval - lower         0.087
+  90 Percent confidence interval - upper         0.149
+  P-value H_0: RMSEA &lt;= 0.050                    0.000
+  P-value H_0: RMSEA &gt;= 0.080                    0.977
+                                                      
+  Robust RMSEA                                   0.118
+  90 Percent confidence interval - lower         0.087
+  90 Percent confidence interval - upper         0.150
+  P-value H_0: Robust RMSEA &lt;= 0.050             0.000
+  P-value H_0: Robust RMSEA &gt;= 0.080             0.977
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.136
+
+Goodness of Fit Index:
+
+  Goodness of Fit Index (GFI)                    0.934
+  90 Percent confidence interval - lower         0.898
+  90 Percent confidence interval - upper         0.963
+                                                      
+  Robust GFI                                     0.934
+  90 Percent confidence interval - lower         0.898
+  90 Percent confidence interval - upper         0.963
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Observed
+  Observed information based on                Hessian
+
+Latent Variables:
+                            Estimate  Std.Err  z-value  P(&gt;|z|) ci.lower
+  Employee_Proficiencies =~                                             
+    q3                         0.423    0.058    7.266    0.000    0.309
+    q4                         0.607    0.053   11.378    0.000    0.503
+    q5                         0.514    0.052    9.830    0.000    0.412
+    q6                         0.615    0.063    9.768    0.000    0.492
+ ci.upper   Std.lv  Std.all
+                           
+    0.537    0.423    0.644
+    0.712    0.607    0.876
+    0.617    0.514    0.783
+    0.739    0.615    0.782
+
+Regressions:
+                   Estimate  Std.Err  z-value  P(&gt;|z|) ci.lower ci.upper
+  q37r ~                                                                
+    q31               0.123    0.082    1.498    0.134   -0.038    0.284
+    q32               0.179    0.079    2.281    0.023    0.025    0.333
+    q33               0.150    0.083    1.814    0.070   -0.012    0.312
+    q34              -0.069    0.072   -0.950    0.342   -0.211    0.073
+    Employ_Prfcncs    0.324    0.071    4.586    0.000    0.185    0.462
+    loan_status      -0.186    0.107   -1.741    0.082   -0.395    0.023
+    residence        -0.240    0.108   -2.228    0.026   -0.451   -0.029
+   Std.lv  Std.all
+                  
+    0.123    0.123
+    0.179    0.208
+    0.150    0.150
+   -0.069   -0.079
+    0.324    0.476
+   -0.186   -0.136
+   -0.240   -0.175
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|) ci.lower ci.upper
+ .q3 ~~                                                                 
+   .q4                0.071    0.028    2.516    0.012    0.016    0.126
+   Std.lv  Std.all
+                  
+    0.071    0.422
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|) ci.lower ci.upper
+   .q3                4.352    0.058   74.983    0.000    4.238    4.465
+   .q4                4.313    0.061   70.388    0.000    4.192    4.433
+   .q5                4.078    0.058   70.247    0.000    3.964    4.192
+   .q6                4.078    0.070   58.648    0.000    3.942    4.214
+   .q37r              2.779    0.520    5.342    0.000    1.759    3.799
+   Std.lv  Std.all
+    4.352    6.628
+    4.313    6.222
+    4.078    6.209
+    4.078    5.184
+    2.779    4.089
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|) ci.lower ci.upper
+   .q3                0.252    0.039    6.491    0.000    0.176    0.328
+   .q4                0.112    0.031    3.566    0.000    0.050    0.173
+   .q5                0.167    0.029    5.696    0.000    0.109    0.224
+   .q6                0.240    0.043    5.625    0.000    0.157    0.324
+   .q37r              0.287    0.040    7.266    0.000    0.210    0.365
+    Employ_Prfcncs    1.000                               1.000    1.000
+   Std.lv  Std.all
+    0.252    0.585
+    0.112    0.233
+    0.167    0.387
+    0.240    0.388
+    0.287    0.622
+    1.000    1.000
+
+R-Square:
+                   Estimate
+    q3                0.415
+    q4                0.767
+    q5                0.613
+    q6                0.612
+    q37r              0.378</code></pre>
+</div>
+</div>
+<p>The alternative model uses 128 observations. I apply the same estimation method as in the primary model and retain observations with missing Q37r through FIML, subject to the missing-data assumptions. I exclude any records with missing observed predictors before estimation.</p>
+<section id="measurement-and-model-fit" class="level3" data-number="8.6.1">
+<h3 data-number="8.6.1" class="anchored" data-anchor-id="measurement-and-model-fit"><span class="header-section-number">8.6.1</span> Measurement and model fit</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb120"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb120-1"><a href="#cb120-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_item_level, <span class="st">&quot;converged&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] TRUE</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb122"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb122-1"><a href="#cb122-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_item_level, <span class="st">&quot;post.check&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] TRUE</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb124"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb124-1"><a href="#cb124-1" aria-hidden="true" tabindex="-1"></a><span class="fu">standardizedSolution</span>(fit_item_level, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                      lhs op                    rhs est.std    se      z pvalue
+1  Employee_Proficiencies =~                     q3   0.644 0.066  9.776  0.000
+2  Employee_Proficiencies =~                     q4   0.876 0.039 22.359  0.000
+3  Employee_Proficiencies =~                     q5   0.783 0.046 17.100  0.000
+4  Employee_Proficiencies =~                     q6   0.782 0.047 16.807  0.000
+5                      q3 ~~                     q4   0.422 0.109  3.873  0.000
+6                    q37r  ~                    q31   0.123 0.082  1.496  0.135
+7                    q37r  ~                    q32   0.208 0.092  2.276  0.023
+8                    q37r  ~                    q33   0.150 0.083  1.810  0.070
+9                    q37r  ~                    q34  -0.079 0.083 -0.951  0.342
+10                   q37r  ~ Employee_Proficiencies   0.476 0.093  5.094  0.000
+11                   q37r  ~            loan_status  -0.136 0.077 -1.771  0.077
+12                   q37r  ~              residence  -0.175 0.077 -2.291  0.022
+13                     q3 ~~                     q3   0.585 0.085  6.887  0.000
+14                     q4 ~~                     q4   0.233 0.069  3.391  0.001
+15                     q5 ~~                     q5   0.387 0.072  5.395  0.000
+16                     q6 ~~                     q6   0.388 0.073  5.338  0.000
+17                   q37r ~~                   q37r   0.622 0.069  9.066  0.000
+18 Employee_Proficiencies ~~ Employee_Proficiencies   1.000 0.000     NA     NA
+19                    q31 ~~                    q31   1.000 0.000     NA     NA
+20                    q31 ~~                    q32   0.278 0.000     NA     NA
+21                    q31 ~~                    q33   0.122 0.000     NA     NA
+22                    q31 ~~                    q34   0.003 0.000     NA     NA
+23                    q31 ~~            loan_status  -0.042 0.000     NA     NA
+24                    q31 ~~              residence   0.142 0.000     NA     NA
+25                    q32 ~~                    q32   1.000 0.000     NA     NA
+26                    q32 ~~                    q33   0.224 0.000     NA     NA
+27                    q32 ~~                    q34   0.388 0.000     NA     NA
+28                    q32 ~~            loan_status  -0.113 0.000     NA     NA
+29                    q32 ~~              residence  -0.039 0.000     NA     NA
+30                    q33 ~~                    q33   1.000 0.000     NA     NA
+31                    q33 ~~                    q34   0.044 0.000     NA     NA
+32                    q33 ~~            loan_status  -0.218 0.000     NA     NA
+33                    q33 ~~              residence   0.004 0.000     NA     NA
+34                    q34 ~~                    q34   1.000 0.000     NA     NA
+35                    q34 ~~            loan_status  -0.136 0.000     NA     NA
+36                    q34 ~~              residence  -0.207 0.000     NA     NA
+37            loan_status ~~            loan_status   1.000 0.000     NA     NA
+38            loan_status ~~              residence  -0.184 0.000     NA     NA
+39              residence ~~              residence   1.000 0.000     NA     NA
+40                     q3 ~1                          6.628 0.424 15.648  0.000
+41                     q4 ~1                          6.222 0.399 15.602  0.000
+42                     q5 ~1                          6.209 0.398 15.600  0.000
+43                     q6 ~1                          5.184 0.336 15.436  0.000
+44                   q37r ~1                          4.089 0.801  5.104  0.000
+45                    q31 ~1                          5.830 0.000     NA     NA
+46                    q32 ~1                          4.708 0.000     NA     NA
+47                    q33 ~1                          5.299 0.000     NA     NA
+48                    q34 ~1                          4.439 0.000     NA     NA
+49            loan_status ~1                          0.910 0.000     NA     NA
+50              residence ~1                          0.896 0.000     NA     NA
+51 Employee_Proficiencies ~1                          0.000 0.000     NA     NA
+   ci.lower ci.upper
+1     0.515    0.773
+2     0.799    0.953
+3     0.693    0.873
+4     0.691    0.873
+5     0.208    0.635
+6    -0.038    0.283
+7     0.029    0.388
+8    -0.012    0.312
+9    -0.241    0.084
+10    0.293    0.659
+11   -0.287    0.015
+12   -0.325   -0.025
+13    0.418    0.751
+14    0.098    0.367
+15    0.246    0.527
+16    0.246    0.531
+17    0.488    0.757
+18    1.000    1.000
+19    1.000    1.000
+20    0.278    0.278
+21    0.122    0.122
+22    0.003    0.003
+23   -0.042   -0.042
+24    0.142    0.142
+25    1.000    1.000
+26    0.224    0.224
+27    0.388    0.388
+28   -0.113   -0.113
+29   -0.039   -0.039
+30    1.000    1.000
+31    0.044    0.044
+32   -0.218   -0.218
+33    0.004    0.004
+34    1.000    1.000
+35   -0.136   -0.136
+36   -0.207   -0.207
+37    1.000    1.000
+38   -0.184   -0.184
+39    1.000    1.000
+40    5.798    7.458
+41    5.440    7.003
+42    5.429    6.989
+43    4.526    5.842
+44    2.519    5.659
+45    5.830    5.830
+46    4.708    4.708
+47    5.299    5.299
+48    4.439    4.439
+49    0.910    0.910
+50    0.896    0.896
+51    0.000    0.000</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb126"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb126-1"><a href="#cb126-1" aria-hidden="true" tabindex="-1"></a><span class="fu">standardizedSolution</span>(fit_item_level) <span class="sc">|&gt;</span></span>
+<span id="cb126-2"><a href="#cb126-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb126-3"><a href="#cb126-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;=~&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb126-4"><a href="#cb126-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 4 × 9
+  lhs                    op    rhs   est.std     se     z pvalue ci.lower
+  &lt;chr&gt;                  &lt;chr&gt; &lt;chr&gt;   &lt;dbl&gt;  &lt;dbl&gt; &lt;dbl&gt;  &lt;dbl&gt;    &lt;dbl&gt;
+1 Employee_Proficiencies =~    q3      0.644 0.0659  9.78      0    0.515
+2 Employee_Proficiencies =~    q4      0.876 0.0392 22.4       0    0.799
+3 Employee_Proficiencies =~    q5      0.783 0.0458 17.1       0    0.693
+4 Employee_Proficiencies =~    q6      0.782 0.0465 16.8       0    0.691
+  ci.upper
+     &lt;dbl&gt;
+1    0.773
+2    0.953
+3    0.873
+4    0.873</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb128"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb128-1"><a href="#cb128-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(fit_item_level, <span class="fu">c</span>(<span class="st">&quot;chisq&quot;</span>, <span class="st">&quot;df&quot;</span>, <span class="st">&quot;pvalue&quot;</span>, <span class="st">&quot;cfi&quot;</span>, <span class="st">&quot;tli&quot;</span>, <span class="st">&quot;rmsea&quot;</span>, <span class="st">&quot;srmr&quot;</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> chisq     df pvalue    cfi    tli  rmsea   srmr 
+77.679 28.000  0.000  0.866  0.808  0.118  0.136 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb130"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb130-1"><a href="#cb130-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavInspect</span>(fit_item_level, <span class="st">&quot;r2&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   q3    q4    q5    q6  q37r 
+0.415 0.767 0.613 0.612 0.378 </code></pre>
+</div>
+</div>
+<p>The convergence check returns TRUE, and the admissibility check returns TRUE. The CFI is 0.866, TLI is 0.808, RMSEA is 0.118 and SRMR is 0.136. At least one of these fit indices does not meet the working guidelines used in M13, so I interpret the coefficients with caution. The model explains 37.8% of the variance in Q37r in this sample. The measurement qualification from M13 still applies; the item-level model is exploratory as well.</p>
+</section>
+<section id="hypothesis-testing-h5ah5d" class="level3" data-number="8.6.2">
+<h3 data-number="8.6.2" class="anchored" data-anchor-id="hypothesis-testing-h5ah5d"><span class="header-section-number">8.6.2</span> Hypothesis testing: H5a–H5d</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb132"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb132-1"><a href="#cb132-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(fit_item_level, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">ci =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                      lhs op                    rhs    est    se      z pvalue
+1  Employee_Proficiencies =~                     q3  0.423 0.058  7.266  0.000
+2  Employee_Proficiencies =~                     q4  0.607 0.053 11.378  0.000
+3  Employee_Proficiencies =~                     q5  0.514 0.052  9.830  0.000
+4  Employee_Proficiencies =~                     q6  0.615 0.063  9.768  0.000
+5                      q3 ~~                     q4  0.071 0.028  2.516  0.012
+6                    q37r  ~                    q31  0.123 0.082  1.498  0.134
+7                    q37r  ~                    q32  0.179 0.079  2.281  0.023
+8                    q37r  ~                    q33  0.150 0.083  1.814  0.070
+9                    q37r  ~                    q34 -0.069 0.072 -0.950  0.342
+10                   q37r  ~ Employee_Proficiencies  0.324 0.071  4.586  0.000
+11                   q37r  ~            loan_status -0.186 0.107 -1.741  0.082
+12                   q37r  ~              residence -0.240 0.108 -2.228  0.026
+13                     q3 ~~                     q3  0.252 0.039  6.491  0.000
+14                     q4 ~~                     q4  0.112 0.031  3.566  0.000
+15                     q5 ~~                     q5  0.167 0.029  5.696  0.000
+16                     q6 ~~                     q6  0.240 0.043  5.625  0.000
+17                   q37r ~~                   q37r  0.287 0.040  7.266  0.000
+18 Employee_Proficiencies ~~ Employee_Proficiencies  1.000 0.000     NA     NA
+19                    q31 ~~                    q31  0.458 0.000     NA     NA
+20                    q31 ~~                    q32  0.149 0.000     NA     NA
+21                    q31 ~~                    q33  0.056 0.000     NA     NA
+22                    q31 ~~                    q34  0.002 0.000     NA     NA
+23                    q31 ~~            loan_status -0.014 0.000     NA     NA
+24                    q31 ~~              residence  0.048 0.000     NA     NA
+25                    q32 ~~                    q32  0.624 0.000     NA     NA
+26                    q32 ~~                    q33  0.120 0.000     NA     NA
+27                    q32 ~~                    q34  0.239 0.000     NA     NA
+28                    q32 ~~            loan_status -0.044 0.000     NA     NA
+29                    q32 ~~              residence -0.015 0.000     NA     NA
+30                    q33 ~~                    q33  0.460 0.000     NA     NA
+31                    q33 ~~                    q34  0.023 0.000     NA     NA
+32                    q33 ~~            loan_status -0.074 0.000     NA     NA
+33                    q33 ~~              residence  0.001 0.000     NA     NA
+34                    q34 ~~                    q34  0.608 0.000     NA     NA
+35                    q34 ~~            loan_status -0.053 0.000     NA     NA
+36                    q34 ~~              residence -0.080 0.000     NA     NA
+37            loan_status ~~            loan_status  0.248 0.000     NA     NA
+38            loan_status ~~              residence -0.046 0.000     NA     NA
+39              residence ~~              residence  0.247 0.000     NA     NA
+40                     q3 ~1                         4.352 0.058 74.983  0.000
+41                     q4 ~1                         4.313 0.061 70.388  0.000
+42                     q5 ~1                         4.078 0.058 70.247  0.000
+43                     q6 ~1                         4.078 0.070 58.648  0.000
+44                   q37r ~1                         2.779 0.520  5.342  0.000
+45                    q31 ~1                         3.945 0.000     NA     NA
+46                    q32 ~1                         3.719 0.000     NA     NA
+47                    q33 ~1                         3.594 0.000     NA     NA
+48                    q34 ~1                         3.461 0.000     NA     NA
+49            loan_status ~1                         0.453 0.000     NA     NA
+50              residence ~1                         0.445 0.000     NA     NA
+51 Employee_Proficiencies ~1                         0.000 0.000     NA     NA
+   ci.lower ci.upper std.lv std.all std.nox
+1     0.309    0.537  0.423   0.644   0.644
+2     0.503    0.712  0.607   0.876   0.876
+3     0.412    0.617  0.514   0.783   0.783
+4     0.492    0.739  0.615   0.782   0.782
+5     0.016    0.126  0.071   0.422   0.422
+6    -0.038    0.284  0.123   0.123   0.181
+7     0.025    0.333  0.179   0.208   0.264
+8    -0.012    0.312  0.150   0.150   0.221
+9    -0.211    0.073 -0.069  -0.079  -0.101
+10    0.185    0.462  0.324   0.476   0.476
+11   -0.395    0.023 -0.186  -0.136  -0.273
+12   -0.451   -0.029 -0.240  -0.175  -0.353
+13    0.176    0.328  0.252   0.585   0.585
+14    0.050    0.173  0.112   0.233   0.233
+15    0.109    0.224  0.167   0.387   0.387
+16    0.157    0.324  0.240   0.388   0.388
+17    0.210    0.365  0.287   0.622   0.622
+18    1.000    1.000  1.000   1.000   1.000
+19    0.458    0.458  0.458   1.000   0.458
+20    0.149    0.149  0.149   0.278   0.149
+21    0.056    0.056  0.056   0.122   0.056
+22    0.002    0.002  0.002   0.003   0.002
+23   -0.014   -0.014 -0.014  -0.042  -0.014
+24    0.048    0.048  0.048   0.142   0.048
+25    0.624    0.624  0.624   1.000   0.624
+26    0.120    0.120  0.120   0.224   0.120
+27    0.239    0.239  0.239   0.388   0.239
+28   -0.044   -0.044 -0.044  -0.113  -0.044
+29   -0.015   -0.015 -0.015  -0.039  -0.015
+30    0.460    0.460  0.460   1.000   0.460
+31    0.023    0.023  0.023   0.044   0.023
+32   -0.074   -0.074 -0.074  -0.218  -0.074
+33    0.001    0.001  0.001   0.004   0.001
+34    0.608    0.608  0.608   1.000   0.608
+35   -0.053   -0.053 -0.053  -0.136  -0.053
+36   -0.080   -0.080 -0.080  -0.207  -0.080
+37    0.248    0.248  0.248   1.000   0.248
+38   -0.046   -0.046 -0.046  -0.184  -0.046
+39    0.247    0.247  0.247   1.000   0.247
+40    4.238    4.465  4.352   6.628   6.628
+41    4.192    4.433  4.313   6.222   6.222
+42    3.964    4.192  4.078   6.209   6.209
+43    3.942    4.214  4.078   5.184   5.184
+44    1.759    3.799  2.779   4.089   4.089
+45    3.945    3.945  3.945   5.830   3.945
+46    3.719    3.719  3.719   4.708   3.719
+47    3.594    3.594  3.594   5.299   3.594
+48    3.461    3.461  3.461   4.439   3.461
+49    0.453    0.453  0.453   0.910   0.453
+50    0.445    0.445  0.445   0.896   0.445
+51    0.000    0.000  0.000   0.000   0.000</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb134"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb134-1"><a href="#cb134-1" aria-hidden="true" tabindex="-1"></a>item_level_results <span class="ot">&lt;-</span> <span class="fu">standardizedSolution</span>(fit_item_level, <span class="at">ci =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb134-2"><a href="#cb134-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_tibble</span>() <span class="sc">|&gt;</span></span>
+<span id="cb134-3"><a href="#cb134-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">&quot;~&quot;</span>, lhs <span class="sc">==</span> <span class="st">&quot;q37r&quot;</span>, rhs <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;q31&quot;</span>, <span class="st">&quot;q32&quot;</span>, <span class="st">&quot;q33&quot;</span>, <span class="st">&quot;q34&quot;</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb134-4"><a href="#cb134-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb134-5"><a href="#cb134-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">Hypothesis =</span> <span class="fu">case_when</span>(</span>
+<span id="cb134-6"><a href="#cb134-6" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q31&quot;</span> <span class="sc">~</span> <span class="st">&quot;H5a&quot;</span>,</span>
+<span id="cb134-7"><a href="#cb134-7" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q32&quot;</span> <span class="sc">~</span> <span class="st">&quot;H5b&quot;</span>,</span>
+<span id="cb134-8"><a href="#cb134-8" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q33&quot;</span> <span class="sc">~</span> <span class="st">&quot;H5c&quot;</span>,</span>
+<span id="cb134-9"><a href="#cb134-9" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q34&quot;</span> <span class="sc">~</span> <span class="st">&quot;H5d&quot;</span></span>
+<span id="cb134-10"><a href="#cb134-10" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb134-11"><a href="#cb134-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">Predictor =</span> <span class="fu">case_when</span>(</span>
+<span id="cb134-12"><a href="#cb134-12" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q31&quot;</span> <span class="sc">~</span> <span class="st">&quot;Financial information confidentiality (Q31)&quot;</span>,</span>
+<span id="cb134-13"><a href="#cb134-13" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q32&quot;</span> <span class="sc">~</span> <span class="st">&quot;Loan-processing promptness (Q32)&quot;</span>,</span>
+<span id="cb134-14"><a href="#cb134-14" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q33&quot;</span> <span class="sc">~</span> <span class="st">&quot;Adequacy of financial services (Q33)&quot;</span>,</span>
+<span id="cb134-15"><a href="#cb134-15" aria-hidden="true" tabindex="-1"></a>      rhs <span class="sc">==</span> <span class="st">&quot;q34&quot;</span> <span class="sc">~</span> <span class="st">&quot;Simplicity of loan applications (Q34)&quot;</span></span>
+<span id="cb134-16"><a href="#cb134-16" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb134-17"><a href="#cb134-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">Expected =</span> <span class="st">&quot;Positive&quot;</span>,</span>
+<span id="cb134-18"><a href="#cb134-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">Decision =</span> <span class="fu">case_when</span>(</span>
+<span id="cb134-19"><a href="#cb134-19" aria-hidden="true" tabindex="-1"></a>      <span class="sc">!</span><span class="fu">lavInspect</span>(fit_item_level, <span class="st">&quot;converged&quot;</span>) <span class="sc">|</span> <span class="sc">!</span><span class="fu">lavInspect</span>(fit_item_level, <span class="st">&quot;post.check&quot;</span>) <span class="sc">~</span> <span class="st">&quot;Cannot assess (model inadmissible)&quot;</span>,</span>
+<span id="cb134-20"><a href="#cb134-20" aria-hidden="true" tabindex="-1"></a>      <span class="fu">is.na</span>(pvalue) <span class="sc">|</span> <span class="fu">is.na</span>(est.std) <span class="sc">~</span> <span class="st">&quot;Cannot assess&quot;</span>,</span>
+<span id="cb134-21"><a href="#cb134-21" aria-hidden="true" tabindex="-1"></a>      est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">&amp;</span> pvalue <span class="sc">&lt;</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Supported (exploratory)&quot;</span>,</span>
+<span id="cb134-22"><a href="#cb134-22" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="st">&quot;Not supported&quot;</span></span>
+<span id="cb134-23"><a href="#cb134-23" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb134-24"><a href="#cb134-24" aria-hidden="true" tabindex="-1"></a>    <span class="at">Interpretation =</span> <span class="fu">case_when</span>(</span>
+<span id="cb134-25"><a href="#cb134-25" aria-hidden="true" tabindex="-1"></a>      <span class="sc">!</span><span class="fu">lavInspect</span>(fit_item_level, <span class="st">&quot;converged&quot;</span>) <span class="sc">|</span> <span class="sc">!</span><span class="fu">lavInspect</span>(fit_item_level, <span class="st">&quot;post.check&quot;</span>) <span class="sc">~</span> <span class="st">&quot;The model checks do not support interpreting this coefficient.&quot;</span>,</span>
+<span id="cb134-26"><a href="#cb134-26" aria-hidden="true" tabindex="-1"></a>      <span class="fu">is.na</span>(pvalue) <span class="sc">|</span> <span class="fu">is.na</span>(est.std) <span class="sc">~</span> <span class="st">&quot;The estimate or p-value is unavailable.&quot;</span>,</span>
+<span id="cb134-27"><a href="#cb134-27" aria-hidden="true" tabindex="-1"></a>      est.std <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">&amp;</span> pvalue <span class="sc">&lt;</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Higher ratings are associated with higher overall efficiency ratings.&quot;</span>,</span>
+<span id="cb134-28"><a href="#cb134-28" aria-hidden="true" tabindex="-1"></a>      est.std <span class="sc">&lt;</span> <span class="dv">0</span> <span class="sc">&amp;</span> pvalue <span class="sc">&lt;</span> .<span class="dv">05</span> <span class="sc">~</span> <span class="st">&quot;Higher ratings are associated with lower overall efficiency ratings, contrary to the hypothesis.&quot;</span>,</span>
+<span id="cb134-29"><a href="#cb134-29" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="st">&quot;There is insufficient evidence of a unique association with overall efficiency.&quot;</span></span>
+<span id="cb134-30"><a href="#cb134-30" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb134-31"><a href="#cb134-31" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb134-32"><a href="#cb134-32" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(Hypothesis) <span class="sc">|&gt;</span></span>
+<span id="cb134-33"><a href="#cb134-33" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(Hypothesis, Predictor, Expected, <span class="at">Beta =</span> est.std, <span class="at">SE =</span> se,</span>
+<span id="cb134-34"><a href="#cb134-34" aria-hidden="true" tabindex="-1"></a>         <span class="at">CI_lower =</span> ci.lower, <span class="at">CI_upper =</span> ci.upper, <span class="at">p =</span> pvalue,</span>
+<span id="cb134-35"><a href="#cb134-35" aria-hidden="true" tabindex="-1"></a>         Decision, Interpretation)</span>
+<span id="cb134-36"><a href="#cb134-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb134-37"><a href="#cb134-37" aria-hidden="true" tabindex="-1"></a>item_level_results <span class="sc">|&gt;</span> <span class="fu">print</span>(<span class="at">n =</span> <span class="cn">Inf</span>, <span class="at">width =</span> <span class="cn">Inf</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 4 × 10
+  Hypothesis Predictor                                   Expected    Beta     SE
+  &lt;chr&gt;      &lt;chr&gt;                                       &lt;chr&gt;      &lt;dbl&gt;  &lt;dbl&gt;
+1 H5a        Financial information confidentiality (Q31) Positive  0.123  0.0819
+2 H5b        Loan-processing promptness (Q32)            Positive  0.208  0.0916
+3 H5c        Adequacy of financial services (Q33)        Positive  0.150  0.0827
+4 H5d        Simplicity of loan applications (Q34)       Positive -0.0788 0.0829
+  CI_lower CI_upper      p Decision               
+     &lt;dbl&gt;    &lt;dbl&gt;  &lt;dbl&gt; &lt;chr&gt;                  
+1  -0.0380   0.283  0.135  Not supported          
+2   0.0290   0.388  0.0228 Supported (exploratory)
+3  -0.0124   0.312  0.0703 Not supported          
+4  -0.241    0.0837 0.342  Not supported          
+  Interpretation                                                                
+  &lt;chr&gt;                                                                         
+1 There is insufficient evidence of a unique association with overall efficienc…
+2 Higher ratings are associated with higher overall efficiency ratings.         
+3 There is insufficient evidence of a unique association with overall efficienc…
+4 There is insufficient evidence of a unique association with overall efficienc…</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb136"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb136-1"><a href="#cb136-1" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(item_level_results, <span class="at">digits =</span> <span class="dv">3</span>, <span class="at">caption =</span> <span class="st">&quot;Item-level SEM results for H5a–H5d&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Item-level SEM results for H5a–H5d</caption>
+<colgroup>
+<col style="width: 5%">
+<col style="width: 21%">
+<col style="width: 4%">
+<col style="width: 3%">
+<col style="width: 2%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 2%">
+<col style="width: 11%">
+<col style="width: 39%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Hypothesis</th>
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: left;">Expected</th>
+<th style="text-align: right;">Beta</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: right;">CI_lower</th>
+<th style="text-align: right;">CI_upper</th>
+<th style="text-align: right;">p</th>
+<th style="text-align: left;">Decision</th>
+<th style="text-align: left;">Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">H5a</td>
+<td style="text-align: left;">Financial information confidentiality (Q31)</td>
+<td style="text-align: left;">Positive</td>
+<td style="text-align: right;">0.123</td>
+<td style="text-align: right;">0.082</td>
+<td style="text-align: right;">-0.038</td>
+<td style="text-align: right;">0.283</td>
+<td style="text-align: right;">0.135</td>
+<td style="text-align: left;">Not supported</td>
+<td style="text-align: left;">There is insufficient evidence of a unique association with overall efficiency.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">H5b</td>
+<td style="text-align: left;">Loan-processing promptness (Q32)</td>
+<td style="text-align: left;">Positive</td>
+<td style="text-align: right;">0.208</td>
+<td style="text-align: right;">0.092</td>
+<td style="text-align: right;">0.029</td>
+<td style="text-align: right;">0.388</td>
+<td style="text-align: right;">0.023</td>
+<td style="text-align: left;">Supported (exploratory)</td>
+<td style="text-align: left;">Higher ratings are associated with higher overall efficiency ratings.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">H5c</td>
+<td style="text-align: left;">Adequacy of financial services (Q33)</td>
+<td style="text-align: left;">Positive</td>
+<td style="text-align: right;">0.150</td>
+<td style="text-align: right;">0.083</td>
+<td style="text-align: right;">-0.012</td>
+<td style="text-align: right;">0.312</td>
+<td style="text-align: right;">0.070</td>
+<td style="text-align: left;">Not supported</td>
+<td style="text-align: left;">There is insufficient evidence of a unique association with overall efficiency.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">H5d</td>
+<td style="text-align: left;">Simplicity of loan applications (Q34)</td>
+<td style="text-align: left;">Positive</td>
+<td style="text-align: right;">-0.079</td>
+<td style="text-align: right;">0.083</td>
+<td style="text-align: right;">-0.241</td>
+<td style="text-align: right;">0.084</td>
+<td style="text-align: right;">0.342</td>
+<td style="text-align: left;">Not supported</td>
+<td style="text-align: left;">There is insufficient evidence of a unique association with overall efficiency.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Each coefficient represents the relationship between one operational item and overall efficiency while holding the other operational items, employee proficiencies, loan status and residence constant. The decisions below concern the coefficients only and should be read together with the convergence, measurement and fit results above.</p>
+<ul>
+<li><strong>H5a (confidentiality):</strong> β = 0.123. Not supported. There is insufficient evidence of a unique association with overall efficiency.</li>
+<li><strong>H5b (processing promptness):</strong> β = 0.208. Supported (exploratory). Higher ratings are associated with higher overall efficiency ratings.</li>
+<li><strong>H5c (service adequacy):</strong> β = 0.15. Not supported. There is insufficient evidence of a unique association with overall efficiency.</li>
+<li><strong>H5d (application simplicity):</strong> β = -0.079. Not supported. There is insufficient evidence of a unique association with overall efficiency.</li>
+</ul>
+<p>The primary model’s standardized Q32-to-Q37r coefficient is 0.145, compared with 0.208 in the alternative model. The alternative coefficient accounts for confidentiality, service adequacy and application simplicity as well as employee proficiencies and the controls. These are different specifications, so a change in the coefficient does not establish that any one additional predictor explains the difference. I do not use a formal fit comparison to choose between these models because their observed variables and structural roles differ. The alternative tests the original H5 item-level relationships; it does not validate the operational-effectiveness factor or establish mediation.</p>
+</section>
 </section>
 </section>
 <section id="interpretation-managerial-meaning-and-limitations" class="level1" data-number="9">
 <h1 data-number="9"><span class="header-section-number">9</span> Interpretation, Managerial Meaning, and Limitations</h1>
 <p>Employee proficiencies have the strongest direct relationship with members’ overall ratings in this model. For EFCU, I would pay particular attention to how members experience employee assistance, including whether employees are available when members need help. The Q32 result does not mean that processing speed is unimportant. EFCU could compare members’ perceptions with actual loan-processing times to understand whether delays are a concern.</p>
 <p>Members with current loans and those in the headquarters area give lower adjusted overall ratings in this model. EFCU could examine their specific concerns before deciding what changes to make. This does not directly answer why members borrow from other institutions, particularly because the detailed reasons in Q29 are not available in the dataset. My earlier Case 31 analyses of loan-rate perceptions and service awareness provide useful context for that separate question.</p>
-<p>The main limitation is the measurement of operational effectiveness. Q32 describes loan-processing promptness, but it does not cover confidentiality, service adequacy or application simplicity. The revised employee CFA also has a high RMSEA, and the residual covariance was selected using the same data. In addition, the ratings come from a single survey rather than measurements taken over time. The sample is limited to the available 128 records, and missing responses may affect the results. A future survey could use a more consistent multi-item scale for operational effectiveness and collect actual processing and borrowing records. A separate sample would help determine whether the revised employee model holds up.</p>
+<p>The main limitation is the measurement of operational effectiveness. Q32 describes loan-processing promptness, but it does not cover confidentiality, service adequacy or application simplicity. The item-level alternative examines those aspects separately, rather than treating them as a validated scale. The revised employee CFA also has a high RMSEA, and the residual covariance was selected using the same data. In addition, the ratings come from a single survey rather than measurements taken over time.</p>
+<p>The sample contains only 128 records, which is relatively small for SEM. As discussed in the SEM foundations lecture, covariance-based estimation also involves distributional assumptions. I treat the questionnaire ratings as approximately continuous for ML estimation, although some items have few categories and favorable responses are concentrated at the upper end of the scale. FIML does not automatically eliminate possible missingness bias. A future survey could use a more consistent multi-item scale for operational effectiveness and collect actual processing and borrowing records. A separate sample would help determine whether the revised employee model holds up.</p>
 </section>
 <section id="conclusion" class="level1" data-number="10">
 <h1 data-number="10"><span class="header-section-number">10</span> Conclusion</h1>
 <p>The two-step analysis illustrates why measurement assessment must precede structural interpretation. The original operational-effectiveness factor cannot be defended as a reliable and valid measure with the supplied indicators. I therefore retain employee proficiencies with the M13 residual covariance and use perceived loan-processing promptness as an observed variable in the exploratory SEM.</p>
-<p>P1 and P2 are supported at the coefficient level, while H5b and P3 are not supported. Employee proficiencies have the strongest direct association with overall managerial and operational efficiency. Loan status and residence also provide useful information about differences in members’ evaluations. What I take away from this assignment is that even when an overall SEM fits well, the quality of the measures still matters. The results help EFCU identify areas to investigate, but they do not establish what causes members to rate the credit union more favorably or borrow elsewhere.</p>
+<p>In the primary model, P1 and P2 are supported at the coefficient level, while H5b and P3 are not supported. Employee proficiencies have the strongest direct association with overall managerial and operational efficiency. The separate item-level analysis reports the decisions for all four H5 hypotheses: H5a: Not supported; H5b: Supported (exploratory); H5c: Not supported; H5d: Not supported. These decisions concern a different model and should not be combined with the primary model’s indirect-effect result. Loan status and residence also provide useful information about differences in members’ evaluations. What I take away from this assignment is that even when an overall SEM fits well, the quality of the measures still matters. The results help EFCU identify areas to investigate, but they do not establish what causes members to rate the credit union more favorably or borrow elsewhere.</p>
 </section>
 <section id="references" class="level1" data-number="11">
 <h1 data-number="11"><span class="header-section-number">11</span> References</h1>
@@ -7956,49 +8615,9 @@ ucrmr.closefit.pvalue    0.939   1.000  0.960</code></pre>
 <section id="appendix-reproducibility-and-publication-links" class="level1" data-number="12">
 <h1 data-number="12"><span class="header-section-number">12</span> Appendix: Reproducibility and Publication Links</h1>
 <ul>
-<li>GitHub repository</li>
-<li>GitHub Pages report</li>
+<li><p><a href="https://github.com/Sheilaaa0312/M15-Structural-Model-Hypothesis-Testing-with-Case-31">GitHub Repository</a></p></li>
+<li><p><a href="https://sheilaaa0312.github.io/M15-Structural-Model-Hypothesis-Testing-with-Case-31/M15_Case31_Structural_Model.html">GitHub Pages Report</a></p></li>
 </ul>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb113"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb113-1"><a href="#cb113-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sessionInfo</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>R version 4.6.1 (2026-06-24)
-Platform: aarch64-apple-darwin23
-Running under: macOS Tahoe 26.6.2
-
-Matrix products: default
-BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
-LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
-
-locale:
-[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
-
-time zone: America/Los_Angeles
-tzcode source: internal
-
-attached base packages:
-[1] stats     graphics  grDevices utils     datasets  methods   base     
-
-other attached packages:
- [1] knitr_1.52      lavaan_0.7-3    psych_2.6.9     haven_2.5.5    
- [5] lubridate_1.9.5 forcats_1.0.1   stringr_1.6.0   dplyr_1.2.1    
- [9] purrr_1.2.2     readr_2.2.0     tidyr_1.3.2     tibble_3.3.1   
-[13] ggplot2_4.0.3   tidyverse_2.0.0
-
-loaded via a namespace (and not attached):
- [1] utf8_1.2.6         generics_0.1.4     stringi_1.8.9      lattice_0.22-9    
- [5] hms_1.1.4          digest_0.6.39      magrittr_2.0.5     evaluate_1.0.5    
- [9] grid_4.6.1         timechange_0.4.0   RColorBrewer_1.1-3 fastmap_1.2.0     
-[13] jsonlite_2.0.0     scales_1.4.0       pbivnorm_0.6.0     mnormt_2.1.2      
-[17] cli_3.6.6          rlang_1.3.0        withr_3.0.3        yaml_2.3.12       
-[21] otel_0.2.0         tools_4.6.1        parallel_4.6.1     tzdb_0.5.0        
-[25] vctrs_0.7.3        R6_2.6.1           stats4_4.6.1       lifecycle_1.0.5   
-[29] htmlwidgets_1.6.4  MASS_7.3-65        pkgconfig_2.0.3    pillar_1.11.1     
-[33] gtable_0.3.6       glue_1.8.1         xfun_0.60          tidyselect_1.2.1  
-[37] rstudioapi_0.19.0  farver_2.1.2       htmltools_0.5.9    nlme_3.1-169      
-[41] rmarkdown_2.31     compiler_4.6.1     S7_0.2.2           quadprog_1.5-8    </code></pre>
-</div>
-</div>
 </section>
 
 </main>
