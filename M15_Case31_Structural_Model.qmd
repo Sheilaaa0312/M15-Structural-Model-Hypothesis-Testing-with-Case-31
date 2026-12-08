@@ -1,0 +1,709 @@
+---
+title: "M15: Structural Model and Hypothesis Testing with Case 31"
+subtitle: "Employees Federal Credit Union"
+author: "Xueying Luo"
+date: today
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    embed-resources: true
+    code-copy: true
+    code-fold: false
+execute:
+  echo: true
+  output: true
+  message: false
+  warning: true
+editor: source
+---
+
+# Purpose and Case Context
+
+Employees Federal Credit Union (EFCU) wants to understand why members borrow elsewhere and how members evaluate its employees, services, management and operations. The case describes a mailed questionnaire and a simple random sample of 300 members from a population of 3,531. The textbook reports 123 retained questionnaires; the supplied SPSS file contains 128 records. I analyze the supplied records without arbitrarily removing cases to match the textbook count. The discrepancy cannot be resolved from the available documentation.
+
+In my earlier Case 31 assignments, I examined how members rated EFCU employees and services and tested the factors related to overall efficiency. Here, I bring some of these relationships together in one model. I am particularly interested in whether members who rate employees more favorably also perceive loan applications as being processed promptly and give higher overall ratings of the credit union. I first review my M13 measurement results because the original operational-effectiveness scale did not perform well.
+
+# Learning Notes: Structural Equation Modeling
+
+## What is SEM?
+
+As explained in the assigned Patrick Sturgis video and Dr. Jung's *Structural Equation Modeling* slides, SEM is a general modeling framework that combines factor analysis, measurement theory, path analysis and regression. It allows multiple interrelated dependence relationships to be examined simultaneously and can represent constructs that cannot be measured directly.
+
+Covariance-based SEM (CB-SEM) evaluates the correspondence between the proposed model and observed covariance structure. PLS-SEM has a different estimation approach and often emphasizes prediction. I use CB-SEM with `lavaan`, as required by this assignment.
+
+## Latent variables, observed variables and measurement error
+
+Following the measurement assessment lecture, an observed score can be expressed as:
+
+$$X_O = X_T + X_S + X_R$$
+
+where $X_T$ is the true score, $X_S$ is systematic error and $X_R$ is random error. Reliability concerns consistency; validity concerns whether the measure represents its intended construct. Reliability is necessary but not sufficient for validity.
+
+Employee proficiencies cannot be observed directly, but Q3–Q6 measure members' perceptions of courtesy, helpfulness, professionalism and availability. A reflective measurement model relates these indicators to a latent factor. As discussed in the SEM foundations lecture, I would expect members with a favorable overall attitude toward EFCU employees to give similar ratings for courtesy, helpfulness, professionalism and availability. This is why I specify Q3–Q6 as reflective indicators of employee proficiencies.
+
+The operational items are less straightforward. A member may be satisfied with the accuracy of account statements but dissatisfied with loan-processing speed. Although these items all concern the credit union's operations, they may not reflect the same underlying attitude. In contrast to the latent employee construct, Q32 and Q37r are observed responses, and their measurement error is not separately estimated. I do not specify a formative model for this assignment.
+
+## Measurement and structural models
+
+The measurement model examines relationships between latent constructs and their indicators. The structural model examines hypothesized directional relationships among constructs and observed variables. Following the two-step approach of Anderson and Gerbing (1988), I evaluate the measurement model before interpreting the structural coefficients.
+
+In a path diagram, latent constructs are represented by ovals, observed variables by rectangles, and measurement errors or disturbances by circles. Single-headed arrows represent directional relationships; double-headed arrows represent covariances. These conventions follow the Sturgis video and Dr. Jung's *Foundations of Structural Equation Modeling* materials.
+
+## Exogenous and endogenous variables
+
+The SEM foundations lecture distinguishes exogenous variables, which are not predicted by other variables in the model, from endogenous variables, which are predicted by one or more variables. In my revised model, loan status and residence are exogenous. Employee proficiencies are endogenous because residence predicts them, but they also predict Q32 and Q37r. Both Q32 and Q37r are endogenous observed variables. This is a useful feature of SEM: the same construct can serve as an outcome in one equation and a predictor in another.
+
+## Direct, indirect and total effects
+
+If employee proficiencies are associated with perceived processing promptness (path $a$), and promptness is associated with overall efficiency (path $b$), the indirect association is $ab$. The direct association conditional on promptness is $c'$, and the total association is $c'+ab$. Unlike mediation, moderation concerns whether an association differs across levels of another variable. I do not estimate a loan-status-by-residence interaction in the primary model because that would address a different hypothesis and outcome.
+
+The cross-sectional design does not establish temporal order. Consequently, directional paths and indirect effects describe associations consistent with the proposed model, not proof of causation.
+
+# Case 31 Hypotheses and Model Rationale
+
+## Original research questions and hypotheses
+
+**R3:** What are the members’ attitudes and beliefs about the proficiencies of credit union employees?
+
+**R4:** Are there any perceived differences on (a) attitude towards employee proficiencies, (b) awareness of services, and (c) operational effectiveness between members who live in the area of the firm’s headquarters and members who live elsewhere?
+
+**R6:** What are the members’ attitudes and beliefs about how effectively the credit union is operated?
+
+**H5a:** Member belief about CU keeps personal financial information confidential will positively influence the overall attitude toward credit union’s operational efficiency.
+
+**H5b:** Loan application processing promptness will positively influence the overall attitude toward credit union’s operational efficiency.
+
+**H5c:** Member satisfaction with level of financial services in meeting needs will positively influence the overall attitude toward credit union’s operational efficiency.
+
+**H5d:** Loan application simplicity and easiness will positively influence the overall attitude toward credit union’s operational efficiency.
+
+R3 and R6 originally concern descriptive evaluations, not directional paths. I use P1–P3 to label the additional relationships proposed for this SEM, rather than assigning them the original hypothesis numbers. R4a motivates residence as a predictor of employee proficiencies; the Q32 path addresses only a selected aspect of R4c. The residence path to overall efficiency is an extension of R4c, not its original operationalization.
+
+I follow the original Hypotheses Assignment worksheet for numbering: H1 concerns Q13r and Q33, H2 compares Q8r and Q30, H3a–H3b concern the loan-status-by-residence interaction on Q33, and H4 concerns loan status and loan-rate evaluations. The M15 instructions use conflicting labels for some relationships. The original item-level efficiency hypotheses are H5a–H5d. I do not force the other hypotheses into this SEM.
+
+## Planned tests and rationale
+
+| Research question / hypothesis | Predictor | Outcome | Variable types | Expected relationship | Planned test |
+|------------|------------|------------|------------|------------|------------|
+| R4a | Residence | Employee proficiencies | Observed → latent | Non-directional | Structural path |
+| P1 (R3/R6 extension) | Employee proficiencies | Q32 | Latent → observed | Positive | Path a |
+| H5b | Q32 | Q37r | Observed → observed | Positive | Path b |
+| P2 (R3/R6 extension) | Employee proficiencies | Q37r | Latent → observed | Positive | Path c′ |
+| P3 (extension of P1 and H5b) | Employee proficiencies | Q37r through Q32 | Latent → observed → observed | Positive | Indirect effect ab |
+| R4c (partial) | Residence | Q32 | Observed → observed | Non-directional | Structural path |
+| R4c (extension) | Residence | Q37r | Observed → observed | Non-directional | Structural path |
+| Controls (H3/H4 context) | Current loan status | Q32, Q37r | Observed → observed | Non-directional | Adjusted paths |
+| H5a (item-level alternative) | Q31 | Q37r | Observed → observed | Positive | Structural path |
+| H5b (item-level alternative) | Q32 | Q37r | Observed → observed | Positive | Structural path |
+| H5c (item-level alternative) | Q33 | Q37r | Observed → observed | Positive | Structural path |
+| H5d (item-level alternative) | Q34 | Q37r | Observed → observed | Positive | Structural path |
+
+Members who perceive employees as helpful, professional and available may also perceive application processing as prompt (P1). Their employee experiences may relate directly to overall evaluations beyond processing promptness (P2). H5b provides the rationale for the promptness-to-efficiency path. P3 combines P1 and H5b to test an indirect association. Current loan status is included because members with and without current loans may have different experiences of lending services. These control paths are extensions, not direct tests of H3 or H4. Residence accounts for potential geographic differences in access and service experience.
+
+The primary SEM tests H5b but not H5a, H5c or H5d separately. To address the original four H5 hypotheses, I also estimate the item-level alternative suggested in the assignment instructions. This alternative uses Q31–Q34 as separate observed predictors of Q37r, together with employee proficiencies, loan status and residence. It builds on my earlier H5a–H5d regression and lets me examine the four operational items without assuming that they form a reliable latent factor. Neither model answers R4b, the full R6 or the broader borrowing-behavior question.
+
+# Constructs, Indicators, and Variable Roles
+
+| Construct or variable | Indicators / items | Scale and coding | Role in revised SEM |
+|------------------|------------------|------------------|------------------|
+| Employee proficiencies | Q3 courteous; Q4 helpful; Q5 professional; Q6 available | 1 strongly disagree–5 strongly agree | Latent, predicted by residence; predicts Q32 and Q37r |
+| Operational effectiveness (original candidate) | Q9r, Q10, Q11, Q12, Q31, Q32, Q33, Q34 | Mixed response formats | Evaluated in original CFA; not retained as a latent predictor |
+| Loan-processing promptness | Q32 | 1 strongly disagree–5 strongly agree | Observed intermediate outcome |
+| Overall managerial and operational efficiency | Q37r | 1 very poor–5 excellent; no opinion excluded | Observed final outcome |
+| Current loan status | Q27 | 1 yes, 0 no | Observed exogenous control |
+| Headquarters-area residence | Q38 | 1 headquarters, 0 elsewhere | Observed exogenous predictor/control |
+
+Q9r measures statement frequency; Q10 measures statement accuracy; Q11 measures statement comprehensibility; Q12 measures confidentiality of account information; Q31 measures confidentiality of personal financial information; Q32 measures processing promptness; Q33 measures adequacy of services; and Q34 measures simplicity of loan applications. In the separate H5 model, Q31–Q34 retain their five-point agreement scales and serve as individual observed predictors.
+
+# Data Preparation
+
+## Load packages and import the original dataset
+
+```{r}
+library(tidyverse)
+library(haven)
+library(psych)
+library(lavaan)
+library(knitr)
+
+raw_data <- read_sav("Case 31 Data_efcu_1.sav") |>
+  rename_with(str_to_lower)
+
+glimpse(raw_data)
+dim(raw_data)
+names(raw_data)
+```
+
+I use the same SPSS file and lowercase variable names as in my M13 assignment. The data contain `r nrow(raw_data)` records and `r ncol(raw_data)` variables. For SEM, I use the individual questionnaire items instead of the composite scores from my earlier assignments.
+
+## Inspect coding, response distributions and missingness
+
+```{r}
+source_items <- c("q3", "q4", "q5", "q6", "q9", "q10", "q11", "q12",
+                  "q27", "q31", "q32", "q33", "q34", "q37", "q38")
+
+raw_data |>
+  select(all_of(source_items)) |>
+  glimpse()
+
+raw_data |>
+  select(all_of(source_items)) |>
+  map(~ attr(.x, "labels"))
+
+raw_data |>
+  select(all_of(source_items)) |>
+  mutate(across(everything(), as.numeric)) |>
+  pivot_longer(everything(), names_to = "item", values_to = "response") |>
+  count(item, response) |>
+  print(n = Inf)
+```
+
+Q3–Q6 and Q31–Q34 are five-point agreement items. Q9 is a frequency item, Q10 a four-category evaluation, and Q11–Q12 yes/no responses. Q27 and Q38 are nominal variables. Q37 uses 1 for excellent and 5 for very poor; 6 is not a substantive rating. The raw frequencies allow unusual codes to be identified before recoding. For Q9, 99 members selected “About right” and 29 selected “Not often enough.” Almost all members answered Yes to Q11, while Q12 contains 22 responses coded as 3. These items have limited variation or missing responses, which helps explain why they may not work well together as indicators of operational effectiveness.
+
+## Recoding and preparation
+
+```{r}
+d <- raw_data |>
+  select(all_of(source_items)) |>
+  mutate(across(everything(), as.numeric)) |>
+  mutate(
+    across(c(q3:q6, q9, q31:q34), ~ if_else(.x %in% 1:5, .x, NA_real_)),
+    q10 = if_else(q10 %in% 1:4, q10, NA_real_),
+    across(c(q11, q12), ~ if_else(.x %in% 1:2, .x, NA_real_)),
+    q9r = 6 - q9,
+    q37r = if_else(q37 %in% 1:5, 6 - q37, NA_real_),
+    loan_status = case_when(q27 == 1 ~ 1, q27 == 2 ~ 0, TRUE ~ NA_real_),
+    residence = case_when(q38 == 1 ~ 1, q38 == 2 ~ 0, TRUE ~ NA_real_)
+  )
+
+d |> count(q9, q9r)
+d |> count(q37, q37r)
+d |> count(q27, loan_status)
+d |> count(q38, residence)
+```
+
+I follow the M13 coding decisions. Reversing Q9 changes the direction of frequency, not satisfaction: receiving statements too often is not necessarily better. I retain the original direction of Q10, Q11 and Q12 for replication of M13. Code 3 on the yes/no questions is treated as missing. Q37r is oriented so higher values indicate more favorable overall evaluations. The loan and residence reference categories are no current loan and outside the headquarters area. No centering or other transformation is used.
+
+```{r}
+cfa_items <- c("q3", "q4", "q5", "q6", "q9r", "q10", "q11", "q12",
+               "q31", "q32", "q33", "q34")
+
+analysis_items <- c(cfa_items, "q37r", "loan_status", "residence")
+
+d |>
+  select(all_of(analysis_items)) |>
+  summarise(across(everything(), ~ sum(is.na(.x)))) |>
+  pivot_longer(everything(), names_to = "item", values_to = "missing") |>
+  print(n = Inf)
+
+d |>
+  select(all_of(analysis_items)) |>
+  psych::describe()
+```
+
+The four employee items have mean ratings above 4 on the five-point agreement scale. Courtesy has the highest mean (4.35), followed by helpfulness (4.31). Professionalism and availability both have mean ratings of about 4.08. These results suggest that members generally agree that EFCU employees are courteous, helpful, professional and available. This also provides descriptive context for R3. I do not compare the means of the operational items directly because their response scales differ.
+
+After recoding, Q12 has 22 missing responses and Q37r has seven. Loan status and residence have no missing values, so no respondents need to be excluded because of the two controls. The restricted responses to some operational items are also worth noting: 125 of 128 members answered Yes to Q11. The item provides relatively little variation for distinguishing members' evaluations of the credit union.
+
+I retain the ML and FIML approach used in M13. FIML uses the available responses when some indicators or outcomes are missing, under the usual missing-data assumptions. I exclude records with missing observed exogenous predictors before estimating each structural model. Treating the ratings as approximately continuous is a limitation, particularly for the binary operational items in the original CFA.
+
+# Proposed Structural Model
+
+## Original integrated candidate from the assignment
+
+```{mermaid}
+flowchart LR
+  E([Employee proficiencies]) -->|a| O([Operational effectiveness])
+  O -->|b| Y[Q37r: Overall efficiency]
+  E -->|c prime| Y
+  E --> Q3[Q3]
+  E --> Q4[Q4]
+  E --> Q5[Q5]
+  E --> Q6[Q6]
+  O --> Q9[Q9r]
+  O --> Q10[Q10]
+  O --> Q11[Q11]
+  O --> Q12[Q12]
+  O --> Q31[Q31]
+  O --> Q32[Q32]
+  O --> Q33[Q33]
+  O --> Q34[Q34]
+  L[Q27: Loan status] -.-> O
+  L -.-> Y
+  R[Q38: Residence] -.-> O
+  R -.-> Y
+```
+
+This figure shows the original two-factor candidate. The complete original specification is recorded below for comparison, but its structural paths are not interpreted because M13 found inadequate measurement quality for operational effectiveness.
+
+```{r}
+original_sem_model <- '
+  Employee_Proficiencies =~ q3 + q4 + q5 + q6
+  Operational_Effectiveness =~ q9r + q10 + q11 + q12 + q31 + q32 + q33 + q34
+  Operational_Effectiveness ~ a*Employee_Proficiencies + loan_status + residence
+  q37r ~ b*Operational_Effectiveness + cprime*Employee_Proficiencies + loan_status + residence
+  indirect := a*b
+  total := cprime + a*b
+'
+cat(original_sem_model)
+```
+
+## Revised exploratory model carried forward from M13
+
+```{mermaid}
+flowchart LR
+  E([Employee proficiencies]) -->|a / P1| M[Q32: Processing promptness]
+  M -->|b / H5b| Y[Q37r: Overall efficiency]
+  E -->|c prime / P2| Y
+  E --> Q3[Q3 Courtesy]
+  E --> Q4[Q4 Helpfulness]
+  E --> Q5[Q5 Professionalism]
+  E --> Q6[Q6 Availability]
+  e3((e3)) --> Q3
+  e4((e4)) --> Q4
+  e5((e5)) --> Q5
+  e6((e6)) --> Q6
+  e3 <-->|Residual covariance| e4
+  zE((zE)) --> E
+  zM((zM)) --> M
+  zY((zY)) --> Y
+  L[Q27: Loan status] -.-> M
+  L -.-> Y
+  R[Q38: Residence] -.->|R4a| E
+  R -.-> M
+  R -.-> Y
+```
+
+In M13, I documented Dr. Jung’s clarification that a weak latent construct may be replaced by one or two items with theoretical and empirical support. My revised model therefore retains employee proficiencies and uses Q32 as an observed measure of loan-processing promptness, not as a measure of operational effectiveness as a whole. The indirect path is employee proficiencies → Q32 → Q37r. Because I developed the measurement revision using the same sample, I treat this model as exploratory.
+
+# R/lavaan Analysis
+
+## Step 1: Reproduce the original two-factor measurement model
+
+```{r}
+measurement_model <- '
+  Employee_Proficiencies =~ q3 + q4 + q5 + q6
+  Operational_Effectiveness =~ q9r + q10 + q11 + q12 + q31 + q32 + q33 + q34
+'
+fit_original <- cfa(measurement_model, data = d,
+                    estimator = "ML", missing = "fiml", std.lv = TRUE)
+summary(fit_original, fit.measures = TRUE, standardized = TRUE, ci = TRUE)
+```
+
+The original two-factor CFA has CFI = `r round(fitMeasures(fit_original, "cfi"), 3)`, TLI = `r round(fitMeasures(fit_original, "tli"), 3)`, RMSEA = `r round(fitMeasures(fit_original, "rmsea"), 3)` and SRMR = `r round(fitMeasures(fit_original, "srmr"), 3)`. In M13, CFI and TLI fell below .90, while RMSEA and SRMR exceeded .08. Taken together, these results indicate that the original model does not represent the relationships among the questionnaire items well. I therefore examine the loadings and measurement quality before deciding which constructs to retain.
+
+```{r}
+fitMeasures(fit_original, c("chisq", "df", "pvalue", "cfi", "tli", "rmsea", "srmr"))
+standardizedSolution(fit_original)
+standardizedSolution(fit_original) |>
+  as_tibble() |>
+  filter(op == "=~") |>
+  print(n = Inf, width = Inf)
+lavInspect(fit_original, "cor.lv")
+```
+
+The employee items have relatively strong loadings (.739–.910 in M13). Q32 has the strongest loading among the operational items (.631), while Q12 has a very weak loading (.080, p = .544). The negative loadings of Q10 and Q11 are understandable because higher raw values mean a less favorable response. The factor correlation is about .662. Unlike the employee items, the operational items ask about several different aspects of service, such as statements, confidentiality and loan applications. This is a possible reason why they do not form a strong single factor.
+
+## Reliability and validity
+
+```{r}
+employee_alpha <- d |>
+  select(q3:q6) |>
+  psych::alpha()
+
+employee_alpha
+
+operational_alpha <- d |>
+  transmute(
+    q9r,
+    q10r = 5 - q10,
+    q11r = 3 - q11,
+    q12r = 3 - q12,
+    q31, q32, q33, q34
+  ) |>
+  psych::alpha(check.keys = FALSE)
+
+operational_alpha
+```
+
+The employee items have Cronbach's alpha of `r round(employee_alpha$total$raw_alpha, 3)`, indicating good internal consistency. The original eight operational items have alpha of `r round(operational_alpha$total$raw_alpha, 3)`. This is much weaker. The measurement assessment lecture describes an alpha of .60 or less as generally unsatisfactory. Members' ratings of the four employee characteristics are more consistent than their evaluations of the different aspects of EFCU's operations.
+
+I reverse Q10–Q12 for this reliability check only so that favorable responses have higher scores. This does not solve the differences in content or response formats. Q9r still measures frequency rather than satisfaction. Also, the eight-item alpha here is not the same as the four-item alpha for Q31–Q34 in my earlier reliability assignment. I examine composite reliability and AVE next because internal consistency alone does not establish construct validity.
+
+```{r}
+original_quality <- standardizedSolution(fit_original) |>
+  as_tibble() |>
+  filter(op == "=~") |>
+  mutate(loading = if_else(rhs %in% c("q10", "q11", "q12"), -est.std, est.std)) |>
+  group_by(lhs) |>
+  summarise(CR = sum(loading)^2 / (sum(loading)^2 + sum(1 - loading^2)),
+            AVE = mean(loading^2), sqrt_AVE = sqrt(AVE), .groups = "drop")
+original_quality
+
+factor_cor <- lavInspect(fit_original, "cor.lv")[1, 2]
+original_quality |>
+  mutate(factor_correlation = factor_cor,
+         fornell_larcker = sqrt_AVE > abs(factor_cor))
+```
+
+In M13, employee proficiencies had CR = .873 and AVE = .635, whereas operational effectiveness had CR = .485 and AVE = .139. The latter fails the working criteria of .70 and .50. Its square root of AVE (.373) is below the factor correlation (.662), so the original two-factor model does not satisfy the Fornell–Larcker criterion. I therefore do not interpret the original integrated SEM as a valid test of the latent operational-effectiveness construct.
+
+## Review the four-item employee measurement model
+
+```{r}
+employee_model <- '
+  Employee_Proficiencies =~ q3 + q4 + q5 + q6
+'
+fit_employee <- cfa(employee_model, data = d,
+                    estimator = "ML", missing = "fiml", std.lv = TRUE)
+summary(fit_employee, fit.measures = TRUE, standardized = TRUE, ci = TRUE)
+modindices(fit_employee, sort. = TRUE)
+```
+
+M13 found that the original four-item employee CFA still had fit concerns. The Q3–Q4 modification was justified in M13 because courtesy and helpfulness are closely related aspects of interpersonal service that may share variance beyond the common factor. I retain that previously documented revision rather than searching for new modifications based on the structural results.
+
+```{r}
+revised_model <- '
+  Employee_Proficiencies =~ q3 + q4 + q5 + q6
+  q3 ~~ q4
+'
+fit_revised <- cfa(revised_model, data = d,
+                   estimator = "ML", missing = "fiml", std.lv = TRUE)
+summary(fit_revised, fit.measures = TRUE, standardized = TRUE, ci = TRUE)
+
+fitMeasures(fit_employee, c("chisq", "df", "pvalue", "cfi", "tli", "rmsea", "srmr"))
+fitMeasures(fit_revised, c("chisq", "df", "pvalue", "cfi", "tli", "rmsea", "srmr"))
+```
+
+After allowing the Q3 and Q4 residuals to correlate, CFI = `r round(fitMeasures(fit_revised, "cfi"), 3)`, TLI = `r round(fitMeasures(fit_revised, "tli"), 3)`, and SRMR = `r round(fitMeasures(fit_revised, "srmr"), 3)`. These indices indicate better fit than the original four-item model. However, RMSEA = `r round(fitMeasures(fit_revised, "rmsea"), 3)` remains high. Although the model has only one degree of freedom, I do not consider the revised factor fully validated. I retain the revision from M13 for exploratory analysis.
+
+```{r}
+revised_loadings <- standardizedSolution(fit_revised) |>
+  as_tibble() |>
+  filter(op == "=~")
+revised_loadings
+
+# Standardized observed-indicator residual covariance matrix.
+theta <- lavInspect(fit_revised, "std")$theta
+theta
+
+revised_quality <- revised_loadings |>
+  summarise(CR = sum(est.std)^2 / (sum(est.std)^2 + sum(theta)),
+            AVE = mean(est.std^2))
+revised_quality
+
+lavInspect(fit_original, "post.check")
+lavInspect(fit_employee, "post.check")
+lavInspect(fit_revised, "post.check")
+```
+
+The revised model has CR = `r round(revised_quality$CR, 3)` and AVE = `r round(revised_quality$AVE, 3)`. I use the same reliability logic as in M13. Because the Q3 and Q4 residuals are allowed to correlate, the error term in the CR denominator must include their covariance twice. The standardized residual covariance matrix already expresses the residuals on the standardized indicator scale; I sum that matrix instead of treating a residual correlation as a covariance. The working guidelines for CR and AVE are .70 and .50, respectively. The revised employee items have acceptable reliability and convergent validity, but the RMSEA result still requires caution. With only one latent factor in the revised model, the original between-factor discriminant-validity comparison no longer applies.
+
+## Decision before structural estimation
+
+Based on these results, I retain Q3–Q6 with the Q3–Q4 residual covariance. I select Q32 because it has the strongest loading of the original operational items and directly corresponds to H5b. It represents perceived loan-processing promptness only. Since the revised employee CFA still has a high RMSEA, the structural analysis that follows is exploratory rather than a confirmed test of a fully validated measurement model.
+
+## Step 2: Combined measurement and structural model
+
+```{r}
+sem_model <- '
+  # Measurement model
+  Employee_Proficiencies =~ q3 + q4 + q5 + q6
+  q3 ~~ q4
+
+  # Structural model
+  Employee_Proficiencies ~ r_emp*residence
+  q32 ~ a*Employee_Proficiencies + l_prompt*loan_status + r_prompt*residence
+  q37r ~ b*q32 + cprime*Employee_Proficiencies + l_overall*loan_status + r_overall*residence
+
+  # Indirect and total effects
+  indirect := a*b
+  total := cprime + a*b
+'
+cat(sem_model)
+
+sem_data <- d |>
+  drop_na(loan_status, residence)
+
+nrow(d)
+nrow(sem_data)
+
+fit_sem <- sem(sem_model, data = sem_data, estimator = "ML",
+               missing = "fiml", std.lv = TRUE)
+summary(fit_sem, fit.measures = TRUE, standardized = TRUE, rsquare = TRUE, ci = TRUE)
+```
+
+I use ML, FIML and `std.lv = TRUE`, consistent with my M13 analysis. I request the standardized estimates, fit measures, R-squared values and confidence intervals. All `r nrow(sem_data)` records remain after checking loan status and residence. The unstandardized coefficients of the binary controls represent adjusted differences between the groups defined in the data preparation section. I report standardized coefficients in the hypothesis table to compare the relationships, and use the confidence intervals and p-values from `lavaan` to assess the evidence.
+
+# Results
+
+## Measurement review within the combined SEM
+
+```{r}
+lavInspect(fit_sem, "converged")
+lavInspect(fit_sem, "post.check")
+standardizedSolution(fit_sem) |>
+  as_tibble() |>
+  filter(op == "=~") |>
+  print(n = Inf, width = Inf)
+```
+
+The convergence and admissibility checks are `r lavInspect(fit_sem, "converged")` and `r lavInspect(fit_sem, "post.check")`, respectively. The four employee items continue to show positive factor loadings, suggesting that courtesy, helpfulness, professionalism and availability remain meaningful indicators of employee proficiencies. However, these results do not remove the measurement concerns identified in the earlier CFA, particularly the elevated RMSEA.
+
+## Structural model fit
+
+```{r}
+fitMeasures(fit_sem, c("chisq", "df", "pvalue", "cfi", "tli", "rmsea",
+                       "rmsea.ci.lower", "rmsea.ci.upper", "srmr"))
+lavInspect(fit_sem, "nobs")
+lavInspect(fit_sem, "r2")
+```
+
+The chi-square test is χ²(`r fitMeasures(fit_sem, "df")`) = `r round(fitMeasures(fit_sem, "chisq"), 3)`, p = `r round(fitMeasures(fit_sem, "pvalue"), 3)`. CFI = `r round(fitMeasures(fit_sem, "cfi"), 3)`, TLI = `r round(fitMeasures(fit_sem, "tli"), 3)`, RMSEA = `r round(fitMeasures(fit_sem, "rmsea"), 3)` and SRMR = `r round(fitMeasures(fit_sem, "srmr"), 3)`. The fit measures indicate that the combined model represents the observed relationships reasonably well. The model explains `r round(lavInspect(fit_sem, "r2")["q37r"] * 100, 1)`% of the variance in members’ overall efficiency ratings. Good overall fit does not remove the measurement limitations identified earlier.
+
+## Hypothesis testing
+
+```{r}
+parameterEstimates(fit_sem, standardized = TRUE, ci = TRUE)
+standardizedSolution(fit_sem, ci = TRUE)
+
+paths <- standardizedSolution(fit_sem, ci = TRUE) |>
+  as_tibble() |>
+  filter(op %in% c("~", ":=")) |>
+  mutate(path_id = if_else(op == ":=", lhs, label))
+paths |> print(n = Inf, width = Inf)
+```
+
+The native estimates provide standardized coefficients, standard errors, confidence intervals and p-values. I use a two-sided .05 significance level and require a positive coefficient for the directional propositions. The confidence intervals and p-values below refer to the standardized estimates.
+
+```{r}
+hypothesis_table <- paths |>
+  mutate(
+    hypothesis = case_when(
+      path_id == "r_emp" ~ "R4a", path_id == "a" ~ "P1",
+      path_id == "b" ~ "H5b", path_id == "cprime" ~ "P2",
+      path_id == "indirect" ~ "P3", path_id == "r_prompt" ~ "R4c (partial)",
+      path_id == "r_overall" ~ "R4c (extension)",
+      path_id %in% c("l_prompt", "l_overall") ~ "Control",
+      path_id == "total" ~ "Total association"
+    ),
+    path = case_when(
+      path_id == "indirect" ~ "Employee proficiencies → Q32 → Q37r",
+      path_id == "total" ~ "Employee proficiencies → Q37r (total)",
+      TRUE ~ str_c(rhs, " → ", lhs)
+    ),
+    expected = if_else(path_id %in% c("a", "b", "cprime", "indirect"),
+                       "Positive", "Non-directional"),
+    decision = case_when(
+      expected == "Positive" & est.std > 0 & pvalue < .05 ~ "Supported (exploratory)",
+      expected == "Positive" ~ "Not supported",
+      pvalue < .05 ~ "Evidence of association",
+      TRUE ~ "No clear evidence"
+    ),
+    interpretation = case_when(
+      pvalue >= .05 ~ "Insufficient evidence of a unique association",
+      path_id == "indirect" & est.std > 0 ~ "Positive indirect association through Q32",
+      path_id == "indirect" ~ "Negative indirect association through Q32",
+      path_id == "total" & est.std > 0 ~ "Positive combined direct and indirect association",
+      path_id == "total" ~ "Negative combined direct and indirect association",
+      est.std > 0 ~ "Positive adjusted association",
+      TRUE ~ "Negative adjusted association"
+    )
+  ) |>
+  select(hypothesis, path, expected, Beta = est.std, SE = se,
+         CI_lower = ci.lower, CI_upper = ci.upper, p = pvalue, decision, interpretation)
+
+hypothesis_table |> print(n = Inf, width = Inf)
+kable(hypothesis_table, digits = 3, caption = "Structural hypothesis-testing summary (supplement to native output)")
+```
+
+**P1:** Employee proficiencies are positively associated with perceived loan-processing promptness (β = .474, p \< .001). Members who view employees as courteous, helpful, professional and available also tend to agree that EFCU processes loan applications promptly. P1 is supported at the coefficient level.
+
+**H5b:** Processing promptness has a positive coefficient (β = .145), but p = .079 and the confidence interval includes zero. H5b is not supported in this model. In my earlier H5a–H5d regression, Q32 was a significant predictor of overall efficiency. That regression included Q31, Q33 and Q34, while the present SEM includes employee proficiencies, loan status and residence. The two models therefore answer somewhat different questions.
+
+**P2:** Employee proficiencies have a positive direct association with overall managerial and operational efficiency (β = .564, p \< .001). Even after accounting for Q32 and the two observed controls, members who evaluate employees more favorably also give higher overall ratings. P2 is supported at the coefficient level.
+
+**R4a and the residence paths:** Residence is not significantly associated with employee proficiencies (β = .125, p = .180) or perceived processing promptness (β = −.116, p = .149). I do not have sufficient evidence of a difference on these measures between members living in and outside the headquarters area. However, the adjusted association between residence and Q37r is negative (β = −.165, p = .024), suggesting that headquarters-area members give lower overall ratings after accounting for the other predictors.
+
+**Loan status:** Current loan status is not significantly associated with Q32 (β = −.096, p = .230). Its adjusted association with Q37r is negative (β = −.150, p = .036), suggesting that members with current loans tend to give lower overall ratings than members without current loans, holding the other predictors constant. These paths provide additional context; they do not test the original H3 interaction or H4 loan-rate hypotheses.
+
+## Direct, indirect and total associations
+
+```{r}
+paths |>
+  filter(path_id %in% c("cprime", "indirect", "total")) |>
+  select(path_id, est.std, se, ci.lower, ci.upper, pvalue)
+
+parameterEstimates(fit_sem, ci = TRUE) |>
+  as_tibble() |>
+  filter(label == "cprime" | op == ":=") |>
+  print(n = Inf, width = Inf)
+```
+
+**Direct effect:** The standardized direct association is .564 (95% CI \[.405, .724\]). This is the association between employee proficiencies and Q37r after accounting for processing promptness and the two controls.
+
+**Indirect effect (P3):** The standardized indirect association through Q32 is .069 (95% CI \[−.008, .146\], p = .081). Because the interval includes zero, P3 is not supported. Although members who rate employees favorably also tend to rate processing promptness favorably, there is not enough evidence that promptness accounts for the relationship with overall efficiency.
+
+**Total effect:** The standardized total association is .633 (95% CI \[.508, .759\]), which combines the direct association of .564 and the indirect association of .069. The direct component is considerably larger. These are associations measured in a cross-sectional survey; they do not establish causal mediation.
+
+## Limited model review
+
+```{r}
+lavResiduals(fit_sem, type = "cor")
+modindices(fit_sem, sort. = TRUE)
+```
+
+The two largest modification indices are for the residual covariances between Q3 and Q5 (6.958) and between Q4 and Q37r (5.159). The largest absolute residual correlation is approximately .090, between Q3 and Q5. Although some local misfit remains, I do not find sufficient theoretical justification in Case 31 to introduce additional residual covariances. I therefore retain the measurement specification from M13.
+
+## Alternative structural model: H5a–H5d at the item level
+
+The primary model focuses on Q32 because of the M13 measurement results. To examine the original H5a–H5d hypotheses more directly, I also use the item-level model suggested in the assignment instructions. The four operational items enter as separate observed predictors rather than as indicators of a latent construct. I keep the revised employee measurement specification from M13 and include employee proficiencies, loan status and residence as additional predictors of Q37r. Unlike the primary model, this model does not propose an indirect pathway through Q32. Its purpose is to assess the individual relationships specified in H5a–H5d.
+
+```{r}
+item_level_model <- '
+  Employee_Proficiencies =~ q3 + q4 + q5 + q6
+  q3 ~~ q4
+
+  q37r ~ q31 + q32 + q33 + q34 +
+         Employee_Proficiencies + loan_status + residence
+'
+
+item_level_data <- d |>
+  drop_na(q31, q32, q33, q34, loan_status, residence)
+
+nrow(item_level_data)
+
+fit_item_level <- sem(
+  item_level_model,
+  data = item_level_data,
+  estimator = "ML",
+  missing = "fiml",
+  std.lv = TRUE
+)
+
+summary(
+  fit_item_level,
+  fit.measures = TRUE,
+  standardized = TRUE,
+  rsquare = TRUE,
+  ci = TRUE
+)
+```
+
+The alternative model uses `r lavInspect(fit_item_level, "nobs")` observations. I apply the same estimation method as in the primary model and retain observations with missing Q37r through FIML, subject to the missing-data assumptions. I exclude any records with missing observed predictors before estimation.
+
+### Measurement and model fit
+
+```{r}
+lavInspect(fit_item_level, "converged")
+lavInspect(fit_item_level, "post.check")
+
+standardizedSolution(fit_item_level, ci = TRUE)
+
+standardizedSolution(fit_item_level) |>
+  as_tibble() |>
+  filter(op == "=~") |>
+  print(n = Inf, width = Inf)
+
+fitMeasures(fit_item_level, c("chisq", "df", "pvalue", "cfi", "tli", "rmsea", "srmr"))
+lavInspect(fit_item_level, "r2")
+```
+
+The convergence check returns `r lavInspect(fit_item_level, "converged")`, and the admissibility check returns `r lavInspect(fit_item_level, "post.check")`. The CFI is `r round(fitMeasures(fit_item_level, "cfi"), 3)`, TLI is `r round(fitMeasures(fit_item_level, "tli"), 3)`, RMSEA is `r round(fitMeasures(fit_item_level, "rmsea"), 3)` and SRMR is `r round(fitMeasures(fit_item_level, "srmr"), 3)`. `r if_else(fitMeasures(fit_item_level, "cfi") >= .90 & fitMeasures(fit_item_level, "tli") >= .90 & fitMeasures(fit_item_level, "rmsea") <= .08 & fitMeasures(fit_item_level, "srmr") <= .08, "These four fit indices meet the working guidelines used in M13.", "At least one of these fit indices does not meet the working guidelines used in M13, so I interpret the coefficients with caution.")` The model explains `r round(lavInspect(fit_item_level, "r2")["q37r"] * 100, 1)`% of the variance in Q37r in this sample. The measurement qualification from M13 still applies; the item-level model is exploratory as well.
+
+### Hypothesis testing: H5a–H5d
+
+```{r}
+parameterEstimates(fit_item_level, standardized = TRUE, ci = TRUE)
+
+item_level_results <- standardizedSolution(fit_item_level, ci = TRUE) |>
+  as_tibble() |>
+  filter(op == "~", lhs == "q37r", rhs %in% c("q31", "q32", "q33", "q34")) |>
+  mutate(
+    Hypothesis = case_when(
+      rhs == "q31" ~ "H5a",
+      rhs == "q32" ~ "H5b",
+      rhs == "q33" ~ "H5c",
+      rhs == "q34" ~ "H5d"
+    ),
+    Predictor = case_when(
+      rhs == "q31" ~ "Financial information confidentiality (Q31)",
+      rhs == "q32" ~ "Loan-processing promptness (Q32)",
+      rhs == "q33" ~ "Adequacy of financial services (Q33)",
+      rhs == "q34" ~ "Simplicity of loan applications (Q34)"
+    ),
+    Expected = "Positive",
+    Decision = case_when(
+      !lavInspect(fit_item_level, "converged") | !lavInspect(fit_item_level, "post.check") ~ "Cannot assess (model inadmissible)",
+      is.na(pvalue) | is.na(est.std) ~ "Cannot assess",
+      est.std > 0 & pvalue < .05 ~ "Supported (exploratory)",
+      TRUE ~ "Not supported"
+    ),
+    Interpretation = case_when(
+      !lavInspect(fit_item_level, "converged") | !lavInspect(fit_item_level, "post.check") ~ "The model checks do not support interpreting this coefficient.",
+      is.na(pvalue) | is.na(est.std) ~ "The estimate or p-value is unavailable.",
+      est.std > 0 & pvalue < .05 ~ "Higher ratings are associated with higher overall efficiency ratings.",
+      est.std < 0 & pvalue < .05 ~ "Higher ratings are associated with lower overall efficiency ratings, contrary to the hypothesis.",
+      TRUE ~ "There is insufficient evidence of a unique association with overall efficiency."
+    )
+  ) |>
+  arrange(Hypothesis) |>
+  select(Hypothesis, Predictor, Expected, Beta = est.std, SE = se,
+         CI_lower = ci.lower, CI_upper = ci.upper, p = pvalue,
+         Decision, Interpretation)
+
+item_level_results |> print(n = Inf, width = Inf)
+kable(item_level_results, digits = 3, caption = "Item-level SEM results for H5a–H5d")
+```
+
+Each coefficient represents the relationship between one operational item and overall efficiency while holding the other operational items, employee proficiencies, loan status and residence constant. The decisions below concern the coefficients only and should be read together with the convergence, measurement and fit results above.
+
+- **H5a (confidentiality):** β = `r item_level_results |> filter(Hypothesis == "H5a") |> pull(Beta) |> round(3)`. `r item_level_results |> filter(Hypothesis == "H5a") |> pull(Decision)`. `r item_level_results |> filter(Hypothesis == "H5a") |> pull(Interpretation)`
+- **H5b (processing promptness):** β = `r item_level_results |> filter(Hypothesis == "H5b") |> pull(Beta) |> round(3)`. `r item_level_results |> filter(Hypothesis == "H5b") |> pull(Decision)`. `r item_level_results |> filter(Hypothesis == "H5b") |> pull(Interpretation)`
+- **H5c (service adequacy):** β = `r item_level_results |> filter(Hypothesis == "H5c") |> pull(Beta) |> round(3)`. `r item_level_results |> filter(Hypothesis == "H5c") |> pull(Decision)`. `r item_level_results |> filter(Hypothesis == "H5c") |> pull(Interpretation)`
+- **H5d (application simplicity):** β = `r item_level_results |> filter(Hypothesis == "H5d") |> pull(Beta) |> round(3)`. `r item_level_results |> filter(Hypothesis == "H5d") |> pull(Decision)`. `r item_level_results |> filter(Hypothesis == "H5d") |> pull(Interpretation)`
+
+The primary model's standardized Q32-to-Q37r coefficient is `r paths |> filter(path_id == "b") |> pull(est.std) |> round(3)`, compared with `r item_level_results |> filter(Hypothesis == "H5b") |> pull(Beta) |> round(3)` in the alternative model. The alternative coefficient accounts for confidentiality, service adequacy and application simplicity as well as employee proficiencies and the controls. These are different specifications, so a change in the coefficient does not establish that any one additional predictor explains the difference. I do not use a formal fit comparison to choose between these models because their observed variables and structural roles differ. The alternative tests the original H5 item-level relationships; it does not validate the operational-effectiveness factor or establish mediation.
+
+# Interpretation, Managerial Meaning, and Limitations
+
+Employee proficiencies have the strongest direct relationship with members’ overall ratings in this model. For EFCU, I would pay particular attention to how members experience employee assistance, including whether employees are available when members need help. The Q32 result does not mean that processing speed is unimportant. EFCU could compare members’ perceptions with actual loan-processing times to understand whether delays are a concern.
+
+Members with current loans and those in the headquarters area give lower adjusted overall ratings in this model. EFCU could examine their specific concerns before deciding what changes to make. This does not directly answer why members borrow from other institutions, particularly because the detailed reasons in Q29 are not available in the dataset. My earlier Case 31 analyses of loan-rate perceptions and service awareness provide useful context for that separate question.
+
+The main limitation is the measurement of operational effectiveness. Q32 describes loan-processing promptness, but it does not cover confidentiality, service adequacy or application simplicity. The item-level alternative examines those aspects separately, rather than treating them as a validated scale. The revised employee CFA also has a high RMSEA, and the residual covariance was selected using the same data. In addition, the ratings come from a single survey rather than measurements taken over time.
+
+The sample contains only 128 records, which is relatively small for SEM. As discussed in the SEM foundations lecture, covariance-based estimation also involves distributional assumptions. I treat the questionnaire ratings as approximately continuous for ML estimation, although some items have few categories and favorable responses are concentrated at the upper end of the scale. FIML does not automatically eliminate possible missingness bias. A future survey could use a more consistent multi-item scale for operational effectiveness and collect actual processing and borrowing records. A separate sample would help determine whether the revised employee model holds up.
+
+# Conclusion
+
+The two-step analysis illustrates why measurement assessment must precede structural interpretation. The original operational-effectiveness factor cannot be defended as a reliable and valid measure with the supplied indicators. I therefore retain employee proficiencies with the M13 residual covariance and use perceived loan-processing promptness as an observed variable in the exploratory SEM.
+
+In the primary model, P1 and P2 are supported at the coefficient level, while H5b and P3 are not supported. Employee proficiencies have the strongest direct association with overall managerial and operational efficiency. The separate item-level analysis reports the decisions for all four H5 hypotheses: `r item_level_results |> mutate(result = str_c(Hypothesis, ": ", Decision)) |> pull(result) |> str_c(collapse = "; ")`. These decisions concern a different model and should not be combined with the primary model's indirect-effect result. Loan status and residence also provide useful information about differences in members’ evaluations. What I take away from this assignment is that even when an overall SEM fits well, the quality of the measures still matters. The results help EFCU identify areas to investigate, but they do not establish what causes members to rate the credit union more favorably or borrow elsewhere.
+
+# References
+
+Anderson, J. C., & Gerbing, D. W. (1988). Structural equation modeling in practice: A review and recommended two-step approach. *Psychological Bulletin, 103*(3), 411–423. <https://doi.org/10.1037/0033-2909.103.3.411>.
+
+Case 31. *Employees Federal Credit Union*, pp. 705–709.
+
+Case 31. *Construct and Measurement Table Assignment: Research Questions Assignment Key* and *Hypotheses Assignment*.
+
+Jung, J. (2026). *Structural Equation Modeling* (Foundations_CV_SEM.pdf); *Measurement: Reliability and Validity*; *Foundations of Structural Equation Modeling*.
+
+Sturgis, P. (n.d.). *Structural Equation Modeling: What is it and what can we use it for? (Part 1 of 6)* \[Video\]. <https://www.youtube.com/watch?v=eKkESdyMG9w>.
+
+Luo, X. (2026). *Case 31 Measurement Model Assessment*, *Case 31 Data Preparation*, *Case 31 Reliability and Factor Analysis*, and *Case 31 H5a–H5d*.
+
+# Appendix: Reproducibility and Publication Links
+
+- [GitHub Repository](https://github.com/Sheilaaa0312/M15-Structural-Model-Hypothesis-Testing-with-Case-31)
+
+- [GitHub Pages Report](https://sheilaaa0312.github.io/M15-Structural-Model-Hypothesis-Testing-with-Case-31/M15_Case31_Structural_Model.html)
+
+```{r}
+sessionInfo()
+```
